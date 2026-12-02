@@ -121,6 +121,7 @@ def main():
     run_e2e = "--no-e2e" not in sys.argv[1:]
     started = time.time()
     run_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    env = environment()  # before the run: the tests rewrite docs/results/*.json, which would look like local edits
     PYTEST_XML.parent.mkdir(exist_ok=True)
     for p in (PYTEST_XML, E2E_XML):
         p.unlink(missing_ok=True)
@@ -155,7 +156,7 @@ def main():
     w("## Run")
     w("")
     w(f"- **Date:** {run_at}")
-    for k, v in environment().items():
+    for k, v in env.items():
         w(f"- **{k}:** {v or 'unknown'}")
     w(f"- **pytest:** exit code {py_rc}, {py_secs:.1f} s wall time")
     w("- **Playwright:** " + (f"exit code {e2e_rc}, {e2e_secs:.1f} s wall time (includes starting an isolated, freshly seeded stack)"
