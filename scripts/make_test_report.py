@@ -105,7 +105,9 @@ def fresh_json(name, since):
 def environment():
     mysql = sh(["bash", "-c", '. scripts/_db_env.sh >/dev/null && my -N -e "SELECT VERSION()"'])
     commit = sh(["git", "rev-parse", "--short", "HEAD"])
-    dirty = sh(["git", "status", "--porcelain", "--untracked-files=no"])
+    # docs/results and the report itself are outputs of this run, not code changes
+    dirty = sh(["git", "status", "--porcelain", "--untracked-files=no", "--", ".",
+                ":(exclude)docs/results", ":(exclude)docs/TEST_REPORT.md"])
     os_name = sh(["bash", "-c", '. /etc/os-release && echo "$PRETTY_NAME"']) or platform.system()
     return {
         "OS": f"{os_name} (kernel {platform.release()}, {platform.machine()})",
