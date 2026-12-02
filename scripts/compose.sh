@@ -7,7 +7,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 PY="${PYTHON:-.venv/bin/python}"
-eval "$("$PY" backend/vault.py --compose-env)"
+_vault_env="$("$PY" backend/vault.py --compose-env)" || exit 1   # error already printed; eval would hide it
+eval "$_vault_env"; unset _vault_env
 VARS=MYSQL_ROOT_PASSWORD,DB_ADMIN_USER,DB_ADMIN_PASSWORD,DB_APP_USER,DB_APP_PASSWORD
 if [[ "${USE_SUDO:-0}" == "1" ]]; then
   exec sudo --preserve-env="$VARS" docker compose "$@"

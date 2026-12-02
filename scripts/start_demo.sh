@@ -17,6 +17,12 @@ WEB_PORT="${ITETS_WEB_PORT:-5174}"
 RESEED=1
 [[ "${1:-}" == "--no-reseed" ]] && RESEED=0
 
+# Every secret comes from the vault (Postgres 'firecontrol'); fail early and plainly if it is down.
+if ! "$PY" backend/vault.py --check; then
+  echo "Cannot start the demo: the secrets above are needed for MySQL, the API and the demo accounts." >&2
+  exit 1
+fi
+
 mkdir -p "$RUN"
 alive() { [[ -f "$RUN/$1.pid" ]] && kill -0 "$(cat "$RUN/$1.pid")" 2>/dev/null; }
 if alive api || alive web; then

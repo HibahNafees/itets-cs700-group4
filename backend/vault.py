@@ -9,6 +9,7 @@ from an environment variable. If that variable is set and non-empty it wins;
 otherwise the vault is used.
 
     python backend/vault.py --compose-env   # prints `export ...` lines for scripts/compose.sh
+    python backend/vault.py --check         # exit 0 if every required secret resolves, else a plain error
 """
 import json
 import os
@@ -36,20 +37,31 @@ class SecretUnavailable(RuntimeError):
     pass
 
 
+class VaultUnreachable(SecretUnavailable):
+    """The vault database itself could not be queried (Postgres down, psql missing, ...)."""
+
+
 @lru_cache(maxsize=None)
 def _vault_row(slug):
-    """The `auth` JSON of an active vault row, or None if the vault is unreachable or has no such row."""
+    """The `auth` JSON of an active vault row, or None if the vault has no such row.
+
+    Raises VaultUnreachable if the vault cannot be queried at all, so a down
+    Postgres is never misreported as a missing secret."""
     psql = shutil.which("psql")
     if not psql:
-        return None
+        raise VaultUnreachable("psql is not installed, so the vault cannot be read.")
     try:
-        out = subprocess.run(
+        proc = subprocess.run(
             [psql, "-X", "-At", "-v", "ON_ERROR_STOP=1", "-v", f"slug={slug}", "-d", VAULT_DB],
             input="SELECT auth FROM ai_providers WHERE slug = :'slug' AND is_active;\n",
-            capture_output=True, text=True, timeout=10, check=True,
-        ).stdout.strip()
-    except (subprocess.SubprocessError, OSError):
-        return None
+            capture_output=True, text=True, timeout=10,
+        )
+    except (subprocess.SubprocessError, OSError) as e:
+        raise VaultUnreachable(f"The vault (Postgres database '{VAULT_DB}') did not answer: {e}") from None
+    if proc.returncode != 0:
+        first = (proc.stderr.strip().splitlines() or ["unknown error"])[0]
+        raise VaultUnreachable(f"The vault (Postgres database '{VAULT_DB}') is unreachable: {first}")
+    out = proc.stdout.strip()
     return json.loads(out) if out else None
 
 
@@ -58,7 +70,12 @@ def secret(slug, key, required=True):
     env_var = SECRETS.get(slug, {}).get(key)
     if env_var and os.environ.get(env_var):
         return os.environ[env_var]
-    row = _vault_row(slug)
+    try:
+        row = _vault_row(slug)
+    except VaultUnreachable:
+        if required:
+            raise
+        return None
     if row and row.get(key):
         return row[key]
     if required:
@@ -79,10 +96,28 @@ def _compose_env():
     return "\n".join(f"export {k}={shlex.quote(v)}" for k, v in pairs.items())
 
 
+REQUIRED = [("itets-mysql-root", "password"), ("itets-mysql-admin", "username"),
+            ("itets-mysql-admin", "password"), ("itets-mysql-app", "username"),
+            ("itets-mysql-app", "password"), ("itets-flask-secret", "secret_key")]
+
+
+def _fail(e):
+    hint = ("\nIs Postgres running?  Check:  pg_isready   /   sudo systemctl status postgresql\n"
+            "Off devbox, set the secrets as environment variables instead (see backend/vault.py)."
+            if isinstance(e, VaultUnreachable) else "")
+    sys.exit(f"ERROR: {e}{hint}")
+
+
 if __name__ == "__main__":
-    if sys.argv[1:] == ["--compose-env"]:
-        if sys.stdout.isatty():
-            sys.exit("Refusing to print secrets to a terminal; use scripts/compose.sh.")
-        print(_compose_env())
-    else:
-        sys.exit(__doc__)
+    try:
+        if sys.argv[1:] == ["--compose-env"]:
+            if sys.stdout.isatty():
+                sys.exit("Refusing to print secrets to a terminal; use scripts/compose.sh.")
+            print(_compose_env())
+        elif sys.argv[1:] == ["--check"]:
+            for slug, key in REQUIRED:
+                secret(slug, key)
+        else:
+            sys.exit(__doc__)
+    except SecretUnavailable as e:
+        _fail(e)

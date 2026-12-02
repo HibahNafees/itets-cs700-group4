@@ -4,7 +4,8 @@
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY="${PYTHON:-$ROOT/.venv/bin/python}"
 if [[ -f "$ROOT/.env" ]]; then set -a; . "$ROOT/.env"; set +a; fi
-eval "$("$PY" "$ROOT/backend/vault.py" --compose-env)"
+_vault_env="$("$PY" "$ROOT/backend/vault.py" --compose-env)" || exit 1   # error already printed; eval would hide it
+eval "$_vault_env"; unset _vault_env
 DB_HOST="${DB_HOST:-127.0.0.1}"
 DB_PORT="${DB_PORT:-3307}"
 DB_NAME="${DB_NAME:-itets}"
