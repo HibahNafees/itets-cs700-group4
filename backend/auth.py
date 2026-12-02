@@ -40,9 +40,14 @@ def load_current_user():
     if now - float(session.get("last_seen", 0)) > current_app.config["SESSION_IDLE_SECONDS"]:
         session.clear()
         raise ApiError(401, "session_expired", MSG_EXPIRED)
-    with get_db().cursor() as cur:
+    conn = get_db()
+    with conn.cursor() as cur:
         cur.execute("SELECT id, username, role, active FROM app_user WHERE id = %s", (uid,))
         user = cur.fetchone()
+    # End this read-only transaction so the handler starts a fresh one. Otherwise the
+    # REPEATABLE READ snapshot taken here would hide rows other requests commit while
+    # the handler waits for a row lock (T-171).
+    conn.rollback()
     if not user or not user["active"]:
         session.clear()
         raise ApiError(401, "not_signed_in", MSG_NOT_SIGNED_IN)

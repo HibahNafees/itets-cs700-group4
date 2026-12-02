@@ -109,6 +109,7 @@ def mask_details(details):
         if isinstance(node, str):
             for n in sorted(names, key=len, reverse=True):
                 node = node.replace(f"Assigned to {n}", HIDDEN_NAME)  # reads better than "Assigned to Assigned ..."
+                node = node.replace(f"Returned from {n}", "Returned (name hidden)")
                 node = node.replace(n, HIDDEN_NAME)
         return node
 

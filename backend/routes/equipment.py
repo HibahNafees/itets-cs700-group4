@@ -196,7 +196,9 @@ def detail(tag):
         cur.execute("SELECT id, event_type, details, actor, created_at FROM history_event "
                     "WHERE asset_tag = %s ORDER BY created_at DESC, id DESC", (tag,))
         history = [history_json(h, names) for h in cur.fetchall()]
-    return jsonify({**to_json(row, names), "history": history})
+    from routes.lifecycle import STATUS_TRANSITIONS
+    return jsonify({**to_json(row, names), "history": history,
+                    "allowed_status_changes": list(STATUS_TRANSITIONS[row["lifecycle_status"]])})
 
 
 # ------------------------------------------------------------------ create
