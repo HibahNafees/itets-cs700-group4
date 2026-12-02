@@ -95,9 +95,18 @@ def test_TC09_search_by_tag_serial_location_department_status_and_name(signed_in
     assert tags(get(q=f"Dept {t} Alpha")) == {f"{t}-001"}                       # holder employee's department
     assert tags(get(q=world["emp1"].split()[1])) == {f"{t}-001"}                # employee name (staff)
 
-    r = get(q="Under maintenance")                                              # status text in q
-    assert f"{t}-003" in tags(r)
-    assert {i["lifecycle_status"] for i in r.get_json()["items"]} == {"Under maintenance"}
+    # status text in q. The test DB may also hold the 1,200-device seed (TC-23/25/26 load it),
+    # so this search can span several pages: read them all, not just page 1 (T-178).
+    items, page = [], 1
+    while True:
+        body = get(q="Under maintenance", page=page).get_json()
+        items += body["items"]
+        if page >= body["pages"]:
+            break
+        page += 1
+    assert len(items) == body["total"]
+    assert f"{t}-003" in {i["asset_tag"] for i in items}
+    assert {i["lifecycle_status"] for i in items} == {"Under maintenance"}
 
 
 def test_TC09_filters_and_paging(signed_in, world):
