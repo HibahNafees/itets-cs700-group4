@@ -20,7 +20,7 @@ def invalid_fields(fields):
 
 
 def json_body():
-    """The request's JSON object, or 400. (The 415 Content-Type check is added in Phase 6.)"""
+    """The request's JSON object, or 400. (Non-JSON Content-Type was already refused with 415 in app.py.)"""
     body = request.get_json(silent=True)
     if not isinstance(body, dict):
         raise ApiError(400, "invalid_input", "The request body must be a JSON object.")

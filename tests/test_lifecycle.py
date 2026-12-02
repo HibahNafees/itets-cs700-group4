@@ -1,19 +1,15 @@
 """Phase 4: assign, return, lifecycle status — TC-10, TC-11, TC-12, TC-13, TC-14, TC-16 (+ TC-04 masking of new events)."""
-import http.cookiejar
 import itertools
 import json
 import random
 import string
 import threading
-import urllib.error
-import urllib.request
 from collections import Counter
 
 import pytest
-from werkzeug.serving import make_server
 
 import db
-from conftest import make_app
+from conftest import http_opener as _opener, http_post as _post
 
 STATUSES = ["Available", "Assigned", "Under maintenance", "Retired", "Lost"]
 # The transition table from brief §4, for POST /status (written out here, NOT imported from the code under test).
@@ -160,30 +156,6 @@ def test_TC11_department_holder_and_non_available_statuses(signed_in, conn, peop
 # ---------------------------------------------------------------- TC-12 (FR-02) concurrency
 
 THREADS = 10
-
-
-@pytest.fixture
-def live_server(test_db_name):
-    app = make_app(test_db_name)
-    srv = make_server("127.0.0.1", 0, app, threaded=True)
-    t = threading.Thread(target=srv.serve_forever, daemon=True)
-    t.start()
-    yield f"http://127.0.0.1:{srv.server_port}"
-    srv.shutdown()
-
-
-def _opener():
-    return urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
-
-
-def _post(opener, url, body):
-    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
-                                 headers={"Content-Type": "application/json"})
-    try:
-        with opener.open(req, timeout=60) as r:
-            return r.status, json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        return e.code, json.loads(e.read())
 
 
 def test_TC12_ten_concurrent_assigns_exactly_one_wins(live_server, make_user, conn, people, device):

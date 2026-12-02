@@ -1,0 +1,221 @@
+{
+  "test": "TC-23",
+  "requirement": "NFR-04",
+  "measured_at": "2026-12-02T04:14:15+00:00",
+  "records": 1200,
+  "queries": 20,
+  "limit_ms": 3000.0,
+  "median_ms": 42.4,
+  "max_ms": 54.7,
+  "min_ms": 22.8,
+  "method": "end-to-end HTTP over localhost to a threaded Werkzeug server; one request per query; time includes auth check, count query, page query and JSON encoding",
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39"
+  },
+  "results": [
+    {
+      "label": "exact tag",
+      "role": "staff",
+      "params": {
+        "q": "LAP-0142"
+      },
+      "ms": 42.3,
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "label": "tag prefix",
+      "role": "staff",
+      "params": {
+        "q": "LAP"
+      },
+      "ms": 42.5,
+      "total": 420,
+      "returned": 50
+    },
+    {
+      "label": "serial fragment",
+      "role": "staff",
+      "params": {
+        "q": "LTBZHDJ"
+      },
+      "ms": 38.5,
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "label": "device type",
+      "role": "staff",
+      "params": {
+        "q": "Monitor"
+      },
+      "ms": 44.2,
+      "total": 330,
+      "returned": 50
+    },
+    {
+      "label": "department name",
+      "role": "staff",
+      "params": {
+        "q": "Finance"
+      },
+      "ms": 49.0,
+      "total": 89,
+      "returned": 50
+    },
+    {
+      "label": "location fragment",
+      "role": "staff",
+      "params": {
+        "q": "HQ"
+      },
+      "ms": 36.0,
+      "total": 539,
+      "returned": 50
+    },
+    {
+      "label": "location name",
+      "role": "staff",
+      "params": {
+        "q": "Riverside Office"
+      },
+      "ms": 35.6,
+      "total": 182,
+      "returned": 50
+    },
+    {
+      "label": "status text",
+      "role": "staff",
+      "params": {
+        "q": "Under maintenance"
+      },
+      "ms": 45.2,
+      "total": 60,
+      "returned": 50
+    },
+    {
+      "label": "status text 2",
+      "role": "staff",
+      "params": {
+        "q": "Lost"
+      },
+      "ms": 51.2,
+      "total": 24,
+      "returned": 24
+    },
+    {
+      "label": "employee surname",
+      "role": "staff",
+      "params": {
+        "q": "Szabo"
+      },
+      "ms": 52.8,
+      "total": 21,
+      "returned": 21
+    },
+    {
+      "label": "employee full name",
+      "role": "staff",
+      "params": {
+        "q": "Jasper Szabo"
+      },
+      "ms": 42.6,
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "label": "status filter",
+      "role": "staff",
+      "params": {
+        "status": "Assigned"
+      },
+      "ms": 30.3,
+      "total": 720,
+      "returned": 50
+    },
+    {
+      "label": "status filter, page 5",
+      "role": "staff",
+      "params": {
+        "status": "Available",
+        "page": 5
+      },
+      "ms": 23.8,
+      "total": 360,
+      "returned": 50
+    },
+    {
+      "label": "department filter",
+      "role": "staff",
+      "params": {
+        "department_id": 2
+      },
+      "ms": 40.2,
+      "total": 89,
+      "returned": 50
+    },
+    {
+      "label": "location filter",
+      "role": "staff",
+      "params": {
+        "location_id": 4
+      },
+      "ms": 22.8,
+      "total": 182,
+      "returned": 50
+    },
+    {
+      "label": "combined q + filters",
+      "role": "staff",
+      "params": {
+        "q": "Laptop",
+        "status": "Assigned",
+        "department_id": 2
+      },
+      "ms": 40.8,
+      "total": 35,
+      "returned": 35
+    },
+    {
+      "label": "no match",
+      "role": "staff",
+      "params": {
+        "q": "zzzz-no-such-thing"
+      },
+      "ms": 53.7,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "label": "injection string",
+      "role": "staff",
+      "params": {
+        "q": "' OR 1=1 -- "
+      },
+      "ms": 54.7,
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "label": "last page, no filter",
+      "role": "staff",
+      "params": {
+        "page": 24
+      },
+      "ms": 53.5,
+      "total": 1200,
+      "returned": 50
+    },
+    {
+      "label": "broad single letter (viewer)",
+      "role": "viewer",
+      "params": {
+        "q": "a"
+      },
+      "ms": 32.5,
+      "total": 1175,
+      "returned": 50
+    }
+  ]
+}

@@ -4,12 +4,20 @@
 """
 import os
 
-from flask import Flask
+from flask import Flask, request
 
 import db
 import vault
-from errors import register_error_handlers
+from errors import ApiError, register_error_handlers
 from routes import auth_routes, equipment, lifecycle, lookups, reports, users
+
+
+WRITE_METHODS = {"POST", "PUT", "PATCH", "DELETE"}
+SECURITY_HEADERS = {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Content-Security-Policy": "default-src 'self'",
+}
 
 
 def _flag(name):
@@ -30,6 +38,20 @@ def create_app(overrides=None):
     )
     if overrides:
         app.config.update(overrides)
+
+    @app.before_request
+    def require_json_for_writes():
+        """Every write must be JSON (415 otherwise) — checked before routing and sign-in."""
+        if request.method in WRITE_METHODS and request.mimetype != "application/json":
+            raise ApiError(415, "unsupported_media_type",
+                           "Send the request body as JSON (Content-Type: application/json).")
+
+    @app.after_request
+    def security_headers(resp):
+        """Added to every response, including errors."""
+        for name, value in SECURITY_HEADERS.items():
+            resp.headers[name] = value
+        return resp
 
     app.teardown_appcontext(db.close_db)
     register_error_handlers(app)

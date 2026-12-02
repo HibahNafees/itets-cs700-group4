@@ -4,14 +4,20 @@ Tests run against a SEPARATE database (TEST_DB_NAME, default itets_test), which 
 dropped and recreated from backend/schema.sql once per test session (admin account).
 The Flask app under test connects with the restricted app account, as in production.
 """
+import http.cookiejar
 import itertools
+import json
 import os
 import secrets
 import sys
+import threading
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 import pytest
 from werkzeug.security import generate_password_hash
+from werkzeug.serving import make_server
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "backend"))
 import db  # noqa: E402
@@ -139,3 +145,35 @@ def org(conn):
         emp_id = cur.lastrowid
     conn.commit()
     return dept_id, emp_id
+
+
+# ---- real HTTP server (threaded) for concurrency and timing tests
+
+@pytest.fixture
+def live_server(test_db_name):
+    """The app on a real threaded HTTP server on a free localhost port; yields its base URL."""
+    srv = make_server("127.0.0.1", 0, make_app(test_db_name), threaded=True)
+    t = threading.Thread(target=srv.serve_forever, daemon=True)
+    t.start()
+    yield f"http://127.0.0.1:{srv.server_port}"
+    srv.shutdown()
+
+
+def http_opener():
+    """A urllib opener with its own cookie jar (= one browser session)."""
+    return urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+
+
+def http_request(opener, url, body=None, method=None):
+    data = json.dumps(body).encode() if body is not None else None
+    req = urllib.request.Request(url, data=data, method=method or ("POST" if data else "GET"),
+                                 headers={"Content-Type": "application/json"} if data else {})
+    try:
+        with opener.open(req, timeout=60) as r:
+            return r.status, json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        return e.code, json.loads(e.read())
+
+
+def http_post(opener, url, body):
+    return http_request(opener, url, body, "POST")
