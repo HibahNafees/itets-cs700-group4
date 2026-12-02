@@ -1,0 +1,14 @@
+{
+  "name": "itets-e2e",
+  "private": true,
+  "description": "Playwright end-to-end tests, accessibility checks, screenshots and demo video for ITETS",
+  "type": "module",
+  "scripts": {
+    "e2e": "playwright test",
+    "screenshots": "playwright test -c playwright.docs.config.js scripts/screenshots.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.10.1",
+    "@playwright/test": "1.49.1"
+  }
+}

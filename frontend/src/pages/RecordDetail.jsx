@@ -76,6 +76,7 @@ export default function RecordDetail() {
         </div>
       )}
 
+      <div className="detail-grid">
       <section className="card" aria-labelledby="fields-h">
         <h2 id="fields-h">Record</h2>
         <dl className="fields">
@@ -129,6 +130,7 @@ export default function RecordDetail() {
           )}
         </section>
       )}
+      </div>
 
       <section className="card" aria-labelledby="history-h">
         <h2 id="history-h">Change history</h2>

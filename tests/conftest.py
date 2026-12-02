@@ -50,6 +50,15 @@ def fresh_db(test_db_name):
 
 
 @pytest.fixture
+def seeded_db(test_db_name, capsys):
+    """Load the full 1,200-record demo seed into the test database (same data as the demo)."""
+    import seed
+    seed.main(["--database", test_db_name, "--no-reference-csv"])
+    capsys.readouterr()  # keep the seed's summary out of the test output
+    return test_db_name
+
+
+@pytest.fixture
 def conn(test_db_name):
     """Admin connection to the test database, for setup and for checking results.
 

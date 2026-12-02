@@ -15,18 +15,10 @@ from urllib.parse import urlencode
 
 import pytest
 
-import seed
 from conftest import http_opener, http_post, http_request
 
 RESULTS = Path(__file__).resolve().parent.parent / "docs" / "results" / "tc23_search_timing.json"
 LIMIT_S = 3.0
-
-
-@pytest.fixture
-def seeded_db(test_db_name, capsys):
-    seed.main(["--database", test_db_name, "--no-reference-csv"])
-    capsys.readouterr()  # keep the seed's summary out of the test output
-    return test_db_name
 
 
 def queries(conn):

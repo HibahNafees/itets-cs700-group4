@@ -13,3 +13,4 @@ playwright-report/
 # local artifacts
 *.sql.gz
 backups/
+.run/

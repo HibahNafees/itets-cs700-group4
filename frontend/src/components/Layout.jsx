@@ -1,4 +1,4 @@
-import { NavLink, Outlet, useNavigate } from 'react-router-dom';
+import { NavLink, Outlet } from 'react-router-dom';
 import { useAuth } from '../auth.jsx';
 
 export function Banner() {
@@ -13,11 +13,10 @@ const ROLE_LABEL = { admin: 'Admin', staff: 'IT Staff', viewer: 'Viewer' };
 
 export default function Layout() {
   const { user, isAdmin, logout } = useAuth();
-  const navigate = useNavigate();
 
   async function signOut() {
+    // logout() marks the sign-out as explicit, so the guard's redirect carries no "from" page (T-172)
     await logout();
-    navigate('/login');
   }
 
   return (

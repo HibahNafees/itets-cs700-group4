@@ -13,10 +13,10 @@ import Users from './pages/Users.jsx';
 import './styles.css';
 
 function RequireAuth({ children }) {
-  const { user, loading } = useAuth();
+  const { user, loading, signedOut } = useAuth();
   const location = useLocation();
   if (loading) return <div className="container"><Loading /></div>;
-  if (!user) return <Navigate to="/login" replace state={{ from: location }} />;
+  if (!user) return <Navigate to="/login" replace state={signedOut ? null : { from: location }} />;
   return children;
 }
 
