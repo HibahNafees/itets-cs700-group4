@@ -12,7 +12,7 @@ from werkzeug.security import generate_password_hash
 import db
 from auth import ROLES, audit, login_required
 from db import get_db
-from errors import ApiError, json_body
+from errors import ApiError, invalid_fields, json_body
 
 bp = Blueprint("users", __name__, url_prefix="/api/users")
 
@@ -25,10 +25,6 @@ USER_COLUMNS = "id, username, role, active, created_at"
 def _public(u):
     return {"id": u["id"], "username": u["username"], "role": u["role"], "active": bool(u["active"]),
             "created_at": u["created_at"].isoformat() if u.get("created_at") else None}
-
-
-def _invalid(fields):
-    raise ApiError(400, "invalid_input", "Please fix: " + ", ".join(fields) + ".", fields=fields)
 
 
 @bp.get("")
@@ -52,7 +48,7 @@ def create_user():
     if role not in ROLES:
         fields["role"] = "Role must be admin, staff or viewer."
     if fields:
-        _invalid(fields)
+        invalid_fields(fields)
     username = username.strip()
 
     conn = get_db()
@@ -86,7 +82,7 @@ def update_user(user_id):
     if not ({"role", "active"} & body.keys()):
         fields["body"] = "Send a new role and/or active (true/false)."
     if fields:
-        _invalid(fields)
+        invalid_fields(fields)
 
     if user_id == g.user["id"] and (body.get("role", "admin") != "admin" or body.get("active", True) is False):
         raise ApiError(400, "cannot_change_self", "You can't disable or demote your own account.")

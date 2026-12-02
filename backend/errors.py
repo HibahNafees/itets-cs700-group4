@@ -14,6 +14,11 @@ def error_response(status, code, message, **extra):
     return resp
 
 
+def invalid_fields(fields):
+    """400 naming every missing/invalid field: {"error", "message", "fields": {name: problem}}."""
+    raise ApiError(400, "invalid_input", "Missing or invalid fields: " + ", ".join(fields) + ".", fields=fields)
+
+
 def json_body():
     """The request's JSON object, or 400. (The 415 Content-Type check is added in Phase 6.)"""
     body = request.get_json(silent=True)

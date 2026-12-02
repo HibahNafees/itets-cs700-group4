@@ -9,7 +9,7 @@ from flask import Flask
 import db
 import vault
 from errors import register_error_handlers
-from routes import auth_routes, users
+from routes import auth_routes, equipment, lookups, users
 
 
 def _flag(name):
@@ -35,6 +35,8 @@ def create_app(overrides=None):
     register_error_handlers(app)
     app.register_blueprint(auth_routes.bp)
     app.register_blueprint(users.bp)
+    app.register_blueprint(equipment.bp)
+    app.register_blueprint(lookups.bp)
     return app
 
 
