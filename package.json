@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "e2e": "playwright test",
-    "screenshots": "playwright test -c playwright.docs.config.js scripts/screenshots.js"
+    "screenshots": "playwright test -c playwright.docs.config.js scripts/screenshots.js",
+    "demo-video": "playwright test -c playwright.docs.config.js scripts/record_demo.js && scripts/convert_demo_video.sh"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.10.1",
