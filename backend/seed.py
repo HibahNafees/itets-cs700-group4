@@ -24,6 +24,7 @@ from werkzeug.security import generate_password_hash
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import db  # noqa: E402
+import vault  # noqa: E402
 
 RANDOM_SEED = 700  # CS 700
 SEED_ACTOR = "seed"
@@ -53,9 +54,9 @@ STATUS_COUNTS = {  # of 1,200: 60% / 30% / 5% / 3% / 2%
 }
 LEGACY_FRACTION = 0.10
 LEGACY_FIELDS = ["warranty_end_date", "purchase_date", "serial_number", "location_id"]
-DEMO_USERS = [("admin.demo", "admin", "DEMO_ADMIN_PASSWORD"),
-              ("staff.demo", "staff", "DEMO_STAFF_PASSWORD"),
-              ("viewer.demo", "viewer", "DEMO_VIEWER_PASSWORD")]
+DEMO_USERS = [("admin.demo", "admin", "itets-demo-admin"),   # (username, role, vault slug)
+              ("staff.demo", "staff", "itets-demo-staff"),
+              ("viewer.demo", "viewer", "itets-demo-viewer")]
 MIN_PASSWORD_LENGTH = 10
 
 
@@ -185,15 +186,15 @@ def build(rng, today):
 
 
 def demo_passwords():
-    """Read demo passwords from the environment; generate any that are unset."""
+    """Demo passwords from the vault (or env override); generate any that are missing."""
     result, generated = {}, []
-    for username, role, env_key in DEMO_USERS:
-        pw = os.environ.get(env_key, "").strip()
+    for username, role, slug in DEMO_USERS:
+        pw = vault.secret(slug, "password", required=False)
         if not pw:
             pw = secrets.token_urlsafe(12)
-            generated.append((username, env_key, pw))
+            generated.append((username, slug, pw))
         elif len(pw) < MIN_PASSWORD_LENGTH:
-            sys.exit(f"{env_key} must be at least {MIN_PASSWORD_LENGTH} characters.")
+            sys.exit(f"Password for {username} ({slug}) must be at least {MIN_PASSWORD_LENGTH} characters.")
         result[username] = pw
     return result, generated
 
@@ -239,7 +240,7 @@ def main(argv=None):
     data = build(random.Random(RANDOM_SEED), today)
 
     db.reset_schema(args.database)
-    conn = db.connect(args.database)
+    conn = db.connect(args.database, role="admin")  # seeding uses the admin account
     try:
         load(conn, data, passwords)
     finally:
@@ -247,7 +248,7 @@ def main(argv=None):
     if not args.no_reference_csv:
         write_reference_csv(data["reference"])
 
-    target = args.database or db.db_settings()["database"]
+    target = args.database or db.default_database()
     print(f"Seeded '{target}' (today={today}): {len(data['departments'])} departments, "
           f"{len(data['locations'])} locations, {len(data['employees'])} employees, "
           f"{len(data['equipment'])} devices ({data['legacy_count']} legacy imported), "
@@ -255,9 +256,9 @@ def main(argv=None):
     if not args.no_reference_csv:
         print(f"Wrote {REFERENCE_CSV.relative_to(db.ROOT_DIR)}")
     if generated:
-        print("\nGenerated demo passwords (shown ONCE — put them in .env to keep them across re-seeds):")
-        for username, env_key, pw in generated:
-            print(f"  {username:12s} {env_key}={pw}")
+        print("\nGenerated demo passwords (shown ONCE — store them in the vault to keep them across re-seeds):")
+        for username, slug, pw in generated:
+            print(f"  {username:12s} vault slug {slug}: {pw}")
 
 
 if __name__ == "__main__":

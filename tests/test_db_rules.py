@@ -110,3 +110,43 @@ def test_TC17_assignment_needs_exactly_one_holder(conn, make_equipment, org, hol
     with conn.cursor() as cur:
         cur.execute("SELECT COUNT(*) AS n FROM assignment WHERE asset_tag = %s", (tag,))
         assert cur.fetchone()["n"] == 0
+
+
+# ---------------------------------------------------------------- TC-15 (FR-07): least-privilege app account
+
+@pytest.mark.parametrize("table", ["history_event", "audit_log"])
+@pytest.mark.parametrize("statement", ["TRUNCATE TABLE {t}", "DROP TABLE {t}", "ALTER TABLE {t} DROP COLUMN actor"])
+def test_TC15_app_user_cannot_truncate_drop_or_alter(app_conn, conn, make_equipment, table, statement):
+    """Triggers don't fire on TRUNCATE/DROP, so the API's MySQL account must not hold those rights at all."""
+    tag = make_equipment()
+    with conn.cursor() as cur:  # make sure there is a row to lose
+        if table == "history_event":
+            cur.execute("INSERT INTO history_event (asset_tag, event_type, details, actor) VALUES (%s, 'created', %s, 'tester')",
+                        (tag, json.dumps({"actor": "tester"})))
+        else:
+            cur.execute("INSERT INTO audit_log (actor, action) VALUES ('tester', 'login_success')")
+        cur.execute(f"SELECT COUNT(*) AS n FROM {table}")
+        before = cur.fetchone()["n"]
+    conn.commit()
+
+    with pytest.raises(pymysql.err.OperationalError) as exc:
+        with app_conn.cursor() as cur:
+            cur.execute(statement.format(t=table))
+    assert exc.value.args[0] == db.ER_TABLEACCESS_DENIED
+    assert "command denied" in exc.value.args[1]
+
+    with conn.cursor() as cur:
+        cur.execute(f"SELECT COUNT(*) AS n FROM {table}")
+        assert cur.fetchone()["n"] == before
+        cur.execute("SELECT COUNT(*) AS n FROM information_schema.columns "
+                    "WHERE table_schema = DATABASE() AND table_name = %s AND column_name = 'actor'", (table,))
+        assert cur.fetchone()["n"] == 1
+
+
+def test_TC15_app_user_has_only_dml_grants(app_conn):
+    with app_conn.cursor() as cur:
+        cur.execute("SHOW GRANTS FOR CURRENT_USER()")
+        grants = " ".join(next(iter(r.values())) for r in cur.fetchall())
+    assert "SELECT, INSERT, UPDATE, DELETE ON" in grants
+    for forbidden in ("ALL PRIVILEGES", "DROP", "ALTER", "CREATE", "TRIGGER", "GRANT OPTION"):
+        assert forbidden not in grants, forbidden

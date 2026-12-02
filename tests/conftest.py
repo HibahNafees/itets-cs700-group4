@@ -1,25 +1,32 @@
 """Shared pytest fixtures.
 
 Tests run against a SEPARATE database (TEST_DB_NAME, default itets_test), which is
-dropped and recreated from backend/schema.sql once per test session.
+dropped and recreated from backend/schema.sql once per test session (admin account).
+The Flask app under test connects with the restricted app account, as in production.
 """
 import itertools
 import os
+import secrets
 import sys
 from pathlib import Path
 
 import pytest
+from werkzeug.security import generate_password_hash
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "backend"))
 import db  # noqa: E402
+from app import create_app  # noqa: E402
 
 TEST_DB = os.environ.get("TEST_DB_NAME", "itets_test")
-_tag_numbers = itertools.count(1)  # unique across the whole test session
+_tag_numbers = itertools.count(1)   # unique across the whole test session
+_user_numbers = itertools.count(1)
+# Fast hash for fixture users only (production uses werkzeug's default scrypt).
+_FIXTURE_HASH_METHOD = "pbkdf2:sha256:1000"
 
 
 @pytest.fixture(scope="session")
 def test_db_name():
-    if TEST_DB == db.db_settings()["database"]:
+    if TEST_DB == db.default_database():
         pytest.exit("TEST_DB_NAME must differ from DB_NAME; refusing to wipe the demo database.")
     db.reset_schema(TEST_DB)
     return TEST_DB
@@ -27,11 +34,74 @@ def test_db_name():
 
 @pytest.fixture
 def conn(test_db_name):
-    """A fresh connection to the test database (rolled back and closed afterwards)."""
-    c = db.connect(test_db_name)
+    """Admin connection to the test database, for setup and for checking results.
+
+    Autocommit, so every check reads the latest committed data (a REPEATABLE READ
+    snapshot left open by an earlier SELECT would hide rows the API wrote since).
+    """
+    c = db.connect(test_db_name, role="admin", autocommit=True)
     yield c
     c.rollback()
     c.close()
+
+
+@pytest.fixture
+def app_conn(test_db_name):
+    """Connection as the restricted app account (the one the API uses)."""
+    c = db.connect(test_db_name, role="app")
+    yield c
+    c.rollback()
+    c.close()
+
+
+def make_app(test_db_name, **config):
+    return create_app({"TESTING": True, "DB_NAME": test_db_name, **config})
+
+
+@pytest.fixture(scope="session")
+def app(test_db_name):
+    return make_app(test_db_name)
+
+
+@pytest.fixture
+def client(app):
+    return app.test_client()
+
+
+@pytest.fixture
+def make_user(conn):
+    """Insert an app_user directly; returns {"id", "username", "password", "role"}."""
+    def _make(role, active=True, prefix=None):
+        username = f"{prefix or role}.t{next(_user_numbers):04d}.{secrets.token_hex(2)}"
+        password = secrets.token_urlsafe(12)
+        with conn.cursor() as cur:
+            cur.execute("INSERT INTO app_user (username, password_hash, role, active) VALUES (%s, %s, %s, %s)",
+                        (username, generate_password_hash(password, method=_FIXTURE_HASH_METHOD), role, active))
+            uid = cur.lastrowid
+        conn.commit()
+        return {"id": uid, "username": username, "password": password, "role": role}
+    return _make
+
+
+def login(client, user):
+    return client.post("/api/login", json={"username": user["username"], "password": user["password"]})
+
+
+@pytest.fixture
+def signed_in(app, make_user):
+    """signed_in("staff") -> (test client with a live session, user dict)."""
+    def _signed_in(role):
+        user = make_user(role)
+        c = app.test_client()
+        assert login(c, user).status_code == 200
+        return c, user
+    return _signed_in
+
+
+def audit_rows(conn, actor):
+    with conn.cursor() as cur:
+        cur.execute("SELECT actor, action, target FROM audit_log WHERE actor = %s ORDER BY id", (actor,))
+        return cur.fetchall()
 
 
 @pytest.fixture
