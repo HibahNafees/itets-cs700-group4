@@ -33,6 +33,17 @@ def test_db_name():
 
 
 @pytest.fixture
+def fresh_db(test_db_name):
+    """Empty the test database (schema re-created) for tests that need exact global totals.
+
+    Safe because every other test creates its own uniquely named rows when it runs.
+    Request this fixture FIRST so users etc. are created after the reset.
+    """
+    db.reset_schema(test_db_name)
+    return test_db_name
+
+
+@pytest.fixture
 def conn(test_db_name):
     """Admin connection to the test database, for setup and for checking results.
 
