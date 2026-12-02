@@ -1,0 +1,1201 @@
+asset_tag,assigned_user,department,location,status
+LAP-0001,,,IT Storage Room,Available
+LAP-0002,Jasper Szabo,Sales,Riverside Office,Assigned
+LAP-0003,Elena Petrov,Consulting,HQ – Floor 4,Assigned
+LAP-0004,Zara Torvik,Marketing,Riverside Office,Assigned
+LAP-0005,Victor Marchetti,Finance,Riverside Office,Assigned
+LAP-0006,,,HQ – Floor 3,Available
+LAP-0007,,,Remote / Home Office,Available
+LAP-0008,Maya Mbeki,Finance,HQ – Floor 4,Assigned
+LAP-0009,Isla Bellamy,Marketing,Riverside Office,Assigned
+LAP-0010,,,Riverside Office,Available
+LAP-0011,,,,Available
+LAP-0012,Talia Fairweather,Marketing,HQ – Floor 3,Assigned
+LAP-0013,Jasper Moreau,Operations,Riverside Office,Assigned
+LAP-0014,Hana Santangelo,Human Resources,HQ – Floor 3,Assigned
+LAP-0015,Lucas Sorensen,Legal,IT Storage Room,Assigned
+LAP-0016,Mira Fairweather,Marketing,IT Storage Room,Assigned
+LAP-0017,Ava Tanaka,Consulting,Riverside Office,Assigned
+LAP-0018,Jonah Marchetti,Finance,HQ – Floor 2,Assigned
+LAP-0019,Jonah Santangelo,Consulting,Remote / Home Office,Assigned
+LAP-0020,Hana Oyelaran,Finance,HQ – Floor 2,Assigned
+LAP-0021,Mateo Ortiz,Sales,HQ – Floor 3,Assigned
+LAP-0022,Desmond Moreau,Consulting,HQ – Floor 4,Assigned
+LAP-0023,Lena Delacroix,Human Resources,HQ – Floor 2,Assigned
+LAP-0024,,,HQ – Floor 2,Available
+LAP-0025,Rafael Quint,Sales,Remote / Home Office,Assigned
+LAP-0026,,,IT Storage Room,Under maintenance
+LAP-0027,Amara Pemberton,Consulting,IT Storage Room,Assigned
+LAP-0028,Dmitri Kessler,Consulting,HQ – Floor 3,Assigned
+LAP-0029,Desmond Quint,Marketing,IT Storage Room,Assigned
+LAP-0030,,,HQ – Floor 2,Available
+LAP-0031,,,HQ – Floor 2,Available
+LAP-0032,,,HQ – Floor 4,Available
+LAP-0033,,,IT Storage Room,Available
+LAP-0034,Marcus Calloway,Marketing,Riverside Office,Assigned
+LAP-0035,Hana Arrowood,Consulting,Riverside Office,Assigned
+LAP-0036,,Consulting,Remote / Home Office,Assigned
+LAP-0037,Elena Ortiz,Legal,,Assigned
+LAP-0038,Keira Haddad,Human Resources,Remote / Home Office,Assigned
+LAP-0039,Zara Whitlock,Operations,Riverside Office,Assigned
+LAP-0040,,,Riverside Office,Available
+LAP-0041,,,HQ – Floor 3,Available
+LAP-0042,,,HQ – Floor 2,Available
+LAP-0043,,,Remote / Home Office,Available
+LAP-0044,Andre Valdivia,Sales,HQ – Floor 3,Assigned
+LAP-0045,,,IT Storage Room,Available
+LAP-0046,,,Riverside Office,Available
+LAP-0047,Ava Quint,Finance,Remote / Home Office,Assigned
+LAP-0048,Tobias Novak,Consulting,HQ – Floor 3,Assigned
+LAP-0049,,,HQ – Floor 4,Available
+LAP-0050,,,Remote / Home Office,Available
+LAP-0051,,,IT Storage Room,Under maintenance
+LAP-0052,Maya Bellamy,Information Technology,IT Storage Room,Assigned
+LAP-0053,,,IT Storage Room,Available
+LAP-0054,,,,Retired
+LAP-0055,Dmitri Abernathy,Information Technology,Riverside Office,Assigned
+LAP-0056,,,HQ – Floor 2,Available
+LAP-0057,,,IT Storage Room,Available
+LAP-0058,,,HQ – Floor 2,Lost
+LAP-0059,Sofia Bellamy,Consulting,Riverside Office,Assigned
+LAP-0060,,,HQ – Floor 3,Lost
+LAP-0061,Priya Tanaka,Consulting,HQ – Floor 4,Assigned
+LAP-0062,,,Riverside Office,Retired
+LAP-0063,,,Remote / Home Office,Available
+LAP-0064,,,HQ – Floor 3,Available
+LAP-0065,Marcus Calloway,Marketing,HQ – Floor 2,Assigned
+LAP-0066,Isla Rasmussen,Legal,HQ – Floor 3,Assigned
+LAP-0067,,,IT Storage Room,Under maintenance
+LAP-0068,,,HQ – Floor 4,Retired
+LAP-0069,Noah Haddad,Consulting,HQ – Floor 2,Assigned
+LAP-0070,,,IT Storage Room,Under maintenance
+LAP-0071,Desmond Moreau,Consulting,HQ – Floor 3,Assigned
+LAP-0072,Elena Ortiz,Legal,Riverside Office,Assigned
+LAP-0073,Leah Szabo,Consulting,IT Storage Room,Assigned
+LAP-0074,Mira Bellamy,Consulting,HQ – Floor 3,Assigned
+LAP-0075,,,IT Storage Room,Under maintenance
+LAP-0076,,Sales,HQ – Floor 2,Assigned
+LAP-0077,,,HQ – Floor 3,Available
+LAP-0078,Mateo Tanaka,Operations,HQ – Floor 4,Assigned
+LAP-0079,,,IT Storage Room,Under maintenance
+LAP-0080,Omar Tanaka,Consulting,IT Storage Room,Assigned
+LAP-0081,Freya Blackwood,Sales,HQ – Floor 3,Assigned
+LAP-0082,,Sales,HQ – Floor 4,Assigned
+LAP-0083,,,Riverside Office,Available
+LAP-0084,Jonah Duarte,Sales,HQ – Floor 2,Assigned
+LAP-0085,Elena Brennan,Marketing,HQ – Floor 3,Assigned
+LAP-0086,Dmitri Achterberg,Operations,Remote / Home Office,Assigned
+LAP-0087,Sofia Whitlock,Consulting,Riverside Office,Assigned
+LAP-0088,,,HQ – Floor 3,Available
+LAP-0089,Isla Bellamy,Marketing,HQ – Floor 3,Assigned
+LAP-0090,Caleb Pemberton,Consulting,Remote / Home Office,Assigned
+LAP-0091,Zara Torvik,Marketing,HQ – Floor 2,Assigned
+LAP-0092,,Consulting,HQ – Floor 4,Assigned
+LAP-0093,Omar Ortiz,Sales,Riverside Office,Assigned
+LAP-0094,,,Riverside Office,Available
+LAP-0095,,,HQ – Floor 3,Available
+LAP-0096,,,Remote / Home Office,Available
+LAP-0097,,,IT Storage Room,Available
+LAP-0098,,,Remote / Home Office,Available
+LAP-0099,Mira Tanaka,Sales,HQ – Floor 3,Assigned
+LAP-0100,Victor Marchetti,Finance,IT Storage Room,Assigned
+LAP-0101,Talia Kessler,Consulting,HQ – Floor 3,Assigned
+LAP-0102,Keira Santangelo,Information Technology,HQ – Floor 4,Assigned
+LAP-0103,Tobias Szabo,Consulting,HQ – Floor 2,Assigned
+LAP-0104,,Operations,HQ – Floor 2,Assigned
+LAP-0105,Jonah Santangelo,Consulting,IT Storage Room,Assigned
+LAP-0106,,,Riverside Office,Available
+LAP-0107,,,HQ – Floor 3,Available
+LAP-0108,,,HQ – Floor 2,Available
+LAP-0109,Isla Rasmussen,Legal,Riverside Office,Assigned
+LAP-0110,,,HQ – Floor 4,Lost
+LAP-0111,,,Remote / Home Office,Available
+LAP-0112,,,Riverside Office,Available
+LAP-0113,,,IT Storage Room,Available
+LAP-0114,Mateo Pemberton,Finance,Riverside Office,Assigned
+LAP-0115,Zara Torvik,Marketing,IT Storage Room,Assigned
+LAP-0116,Ava Abernathy,Consulting,Riverside Office,Assigned
+LAP-0117,,Sales,HQ – Floor 3,Assigned
+LAP-0118,,,Remote / Home Office,Available
+LAP-0119,,,Remote / Home Office,Lost
+LAP-0120,,,HQ – Floor 2,Available
+LAP-0121,Hana Torvik,Consulting,Riverside Office,Assigned
+LAP-0122,Liam Valdivia,Consulting,HQ – Floor 2,Assigned
+LAP-0123,Celia Marchetti,Finance,IT Storage Room,Assigned
+LAP-0124,Mira Quint,Human Resources,HQ – Floor 3,Assigned
+LAP-0125,,,HQ – Floor 4,Available
+LAP-0126,Priya Torvik,Legal,HQ – Floor 4,Assigned
+LAP-0127,,,HQ – Floor 4,Retired
+LAP-0128,Felix Delacroix,Information Technology,IT Storage Room,Assigned
+LAP-0129,,,Riverside Office,Available
+LAP-0130,Silas Okafor,Finance,HQ – Floor 2,Assigned
+LAP-0131,,,HQ – Floor 4,Available
+LAP-0132,,,IT Storage Room,Available
+LAP-0133,,,HQ – Floor 2,Available
+LAP-0134,,,Remote / Home Office,Available
+LAP-0135,,,Remote / Home Office,Available
+LAP-0136,Mateo Tanaka,Operations,IT Storage Room,Assigned
+LAP-0137,Mira Ortiz,Sales,HQ – Floor 4,Assigned
+LAP-0138,,,Remote / Home Office,Lost
+LAP-0139,,,HQ – Floor 4,Available
+LAP-0140,Nina Sorensen,Finance,Remote / Home Office,Assigned
+LAP-0141,Ava Tanaka,Consulting,Remote / Home Office,Assigned
+LAP-0142,Silas Okafor,Finance,IT Storage Room,Assigned
+LAP-0143,,,Riverside Office,Available
+LAP-0144,Desmond Mbeki,Operations,HQ – Floor 2,Assigned
+LAP-0145,,,,Available
+LAP-0146,,,HQ – Floor 4,Available
+LAP-0147,Ines Valdivia,Sales,HQ – Floor 3,Assigned
+LAP-0148,Lena Lachance,Sales,HQ – Floor 2,Assigned
+LAP-0149,Lena Lachance,Sales,IT Storage Room,Assigned
+LAP-0150,Lena Lachance,Sales,HQ – Floor 3,Assigned
+LAP-0151,,,HQ – Floor 3,Available
+LAP-0152,Elena Brennan,Marketing,IT Storage Room,Assigned
+LAP-0153,Celia Achterberg,Operations,IT Storage Room,Assigned
+LAP-0154,,,Remote / Home Office,Available
+LAP-0155,Amara Lachance,Finance,HQ – Floor 3,Assigned
+LAP-0156,Keira Novak,Operations,Remote / Home Office,Assigned
+LAP-0157,Lena Tanaka,Operations,Remote / Home Office,Assigned
+LAP-0158,Andre Valdivia,Sales,HQ – Floor 2,Assigned
+LAP-0159,,,IT Storage Room,Under maintenance
+LAP-0160,,,IT Storage Room,Available
+LAP-0161,,,HQ – Floor 3,Available
+LAP-0162,Caleb Quint,Consulting,,Assigned
+LAP-0163,Rowan Petrov,Legal,IT Storage Room,Assigned
+LAP-0164,,,HQ – Floor 4,Available
+LAP-0165,Jonah Pemberton,Finance,HQ – Floor 3,Assigned
+LAP-0166,Ava Tanaka,Consulting,HQ – Floor 3,Assigned
+LAP-0167,Isla Rasmussen,Legal,HQ – Floor 3,Assigned
+LAP-0168,Lena Arrowood,Marketing,HQ – Floor 4,Assigned
+LAP-0169,Celia Achterberg,Operations,HQ – Floor 3,Assigned
+LAP-0170,Priya Duarte,Consulting,HQ – Floor 2,Assigned
+LAP-0171,,,HQ – Floor 2,Available
+LAP-0172,,Human Resources,HQ – Floor 2,Assigned
+LAP-0173,Marcus Abernathy,Consulting,HQ – Floor 3,Assigned
+LAP-0174,Victor Tanaka,Sales,HQ – Floor 3,Assigned
+LAP-0175,Dmitri Santangelo,Consulting,Riverside Office,Assigned
+LAP-0176,,,Riverside Office,Available
+LAP-0177,,,Remote / Home Office,Retired
+LAP-0178,,,HQ – Floor 2,Available
+LAP-0179,,,IT Storage Room,Under maintenance
+LAP-0180,,Sales,HQ – Floor 2,Assigned
+LAP-0181,,,HQ – Floor 4,Available
+LAP-0182,Lena Kowalczyk,Finance,IT Storage Room,Assigned
+LAP-0183,,Information Technology,HQ – Floor 3,Assigned
+LAP-0184,Desmond Varga,Sales,,Assigned
+LAP-0185,,,HQ – Floor 3,Available
+LAP-0186,,,HQ – Floor 3,Available
+LAP-0187,Zara Kowalczyk,Information Technology,HQ – Floor 4,Assigned
+LAP-0188,Amara Blackwood,Human Resources,,Assigned
+LAP-0189,Jonah Haddad,Consulting,Remote / Home Office,Assigned
+LAP-0190,Isla Rasmussen,Legal,Remote / Home Office,Assigned
+LAP-0191,Silas Delacroix,Operations,HQ – Floor 3,Assigned
+LAP-0192,,,Riverside Office,Available
+LAP-0193,,,Riverside Office,Lost
+LAP-0194,Desmond Varga,Sales,IT Storage Room,Assigned
+LAP-0195,,,,Available
+LAP-0196,,,HQ – Floor 4,Available
+LAP-0197,Victor Tanaka,Sales,HQ – Floor 4,Assigned
+LAP-0198,Tobias Brennan,Operations,HQ – Floor 4,Assigned
+LAP-0199,Desmond Brennan,Information Technology,HQ – Floor 2,Assigned
+LAP-0200,Andre Whitlock,Consulting,,Assigned
+LAP-0201,,,HQ – Floor 4,Available
+LAP-0202,Zara Torvik,Marketing,HQ – Floor 3,Assigned
+LAP-0203,,,IT Storage Room,Available
+LAP-0204,,Legal,Remote / Home Office,Assigned
+LAP-0205,Isla Brennan,Consulting,Remote / Home Office,Assigned
+LAP-0206,,,Remote / Home Office,Available
+LAP-0207,,,Riverside Office,Retired
+LAP-0208,,,IT Storage Room,Under maintenance
+LAP-0209,,,IT Storage Room,Available
+LAP-0210,Ines Varga,Information Technology,,Assigned
+LAP-0211,,,IT Storage Room,Available
+LAP-0212,Victor Fairweather,Operations,Remote / Home Office,Assigned
+LAP-0213,Andre Valdivia,Sales,HQ – Floor 4,Assigned
+LAP-0214,,,IT Storage Room,Under maintenance
+LAP-0215,,,HQ – Floor 3,Available
+LAP-0216,Marcus Tanaka,Finance,HQ – Floor 3,Assigned
+LAP-0217,,,Riverside Office,Available
+LAP-0218,Liam Oyelaran,Finance,Remote / Home Office,Assigned
+LAP-0219,,,HQ – Floor 3,Available
+LAP-0220,Rafael Sorensen,Finance,Riverside Office,Assigned
+LAP-0221,,,HQ – Floor 3,Available
+LAP-0222,,,Riverside Office,Available
+LAP-0223,,,Riverside Office,Available
+LAP-0224,Ethan Nakashima,Information Technology,HQ – Floor 2,Assigned
+LAP-0225,,,HQ – Floor 4,Available
+LAP-0226,,,IT Storage Room,Under maintenance
+LAP-0227,Amara Blackwood,Human Resources,Riverside Office,Assigned
+LAP-0228,Jasper Nakashima,Marketing,HQ – Floor 2,Assigned
+LAP-0229,,Sales,Riverside Office,Assigned
+LAP-0230,Andre Kessler,Human Resources,HQ – Floor 3,Assigned
+LAP-0231,,,IT Storage Room,Under maintenance
+LAP-0232,Sofia Sorensen,Consulting,IT Storage Room,Assigned
+LAP-0233,Marcus Calloway,Marketing,HQ – Floor 4,Assigned
+LAP-0234,Yara Varga,Human Resources,Remote / Home Office,Assigned
+LAP-0235,Zara Haddad,Marketing,IT Storage Room,Assigned
+LAP-0236,Chloe Kessler,Information Technology,Riverside Office,Assigned
+LAP-0237,,,HQ – Floor 3,Available
+LAP-0238,Priya Valdivia,Finance,HQ – Floor 2,Assigned
+LAP-0239,Victor Szabo,Consulting,HQ – Floor 4,Assigned
+LAP-0240,Victor Nakashima,Sales,HQ – Floor 4,Assigned
+LAP-0241,,,IT Storage Room,Under maintenance
+LAP-0242,Dmitri Kessler,Consulting,Remote / Home Office,Assigned
+LAP-0243,,Finance,HQ – Floor 2,Assigned
+LAP-0244,Mateo Ortiz,Sales,HQ – Floor 2,Assigned
+LAP-0245,Andre Holloway,Marketing,HQ – Floor 3,Assigned
+LAP-0246,,,IT Storage Room,Available
+LAP-0247,Noah Valdivia,Legal,Riverside Office,Assigned
+LAP-0248,,,HQ – Floor 3,Available
+LAP-0249,Jasper Ellsworth,Consulting,HQ – Floor 3,Assigned
+LAP-0250,Jasper Holloway,Marketing,IT Storage Room,Assigned
+LAP-0251,,,,Available
+LAP-0252,,Information Technology,IT Storage Room,Assigned
+LAP-0253,,,Riverside Office,Available
+LAP-0254,,,HQ – Floor 3,Retired
+LAP-0255,,,HQ – Floor 2,Available
+LAP-0256,,,IT Storage Room,Under maintenance
+LAP-0257,Marcus Arrowood,Human Resources,HQ – Floor 4,Assigned
+LAP-0258,,,Riverside Office,Retired
+LAP-0259,,,Remote / Home Office,Available
+LAP-0260,Amara Pemberton,Consulting,IT Storage Room,Assigned
+LAP-0261,Marcus Haddad,Sales,IT Storage Room,Assigned
+LAP-0262,Rafael Valdivia,Finance,Remote / Home Office,Assigned
+LAP-0263,,,HQ – Floor 4,Available
+LAP-0264,Rowan Lindqvist,Information Technology,Riverside Office,Assigned
+LAP-0265,Nina Okafor,Operations,IT Storage Room,Assigned
+LAP-0266,Mira Valdivia,Consulting,HQ – Floor 4,Assigned
+LAP-0267,,,HQ – Floor 3,Available
+LAP-0268,Felix Delacroix,Information Technology,Riverside Office,Assigned
+LAP-0269,Dmitri Achterberg,Operations,Remote / Home Office,Assigned
+LAP-0270,Hugo Brennan,Finance,HQ – Floor 4,Assigned
+LAP-0271,Marcus Tanaka,Finance,HQ – Floor 3,Assigned
+LAP-0272,,,IT Storage Room,Under maintenance
+LAP-0273,,,,Available
+LAP-0274,Noah Ellsworth,Consulting,Riverside Office,Assigned
+LAP-0275,Isla Kessler,Consulting,IT Storage Room,Assigned
+LAP-0276,Isla Bellamy,Marketing,Remote / Home Office,Assigned
+LAP-0277,Marcus Blackwood,Consulting,HQ – Floor 2,Assigned
+LAP-0278,Rowan Moreau,Consulting,IT Storage Room,Assigned
+LAP-0279,,,HQ – Floor 2,Available
+LAP-0280,Hugo Achterberg,Consulting,HQ – Floor 2,Assigned
+LAP-0281,,Information Technology,,Assigned
+LAP-0282,,,IT Storage Room,Retired
+LAP-0283,Lena Szabo,Consulting,IT Storage Room,Assigned
+LAP-0284,Keira Iyer,Consulting,IT Storage Room,Assigned
+LAP-0285,,,IT Storage Room,Under maintenance
+LAP-0286,Mateo Pemberton,Finance,IT Storage Room,Assigned
+LAP-0287,,,HQ – Floor 3,Retired
+LAP-0288,,Legal,IT Storage Room,Assigned
+LAP-0289,,,HQ – Floor 3,Available
+LAP-0290,,Human Resources,IT Storage Room,Assigned
+LAP-0291,Mira Okafor,Information Technology,Riverside Office,Assigned
+LAP-0292,Desmond Quint,Marketing,HQ – Floor 4,Assigned
+LAP-0293,Liam Galloway,Operations,IT Storage Room,Assigned
+LAP-0294,Liam Nakashima,Consulting,HQ – Floor 2,Assigned
+LAP-0295,,,IT Storage Room,Under maintenance
+LAP-0296,,,Riverside Office,Available
+LAP-0297,Caleb Lindqvist,Consulting,IT Storage Room,Assigned
+LAP-0298,,,HQ – Floor 2,Available
+LAP-0299,Ava Brennan,Human Resources,HQ – Floor 3,Assigned
+LAP-0300,,,HQ – Floor 2,Available
+LAP-0301,,,HQ – Floor 3,Available
+LAP-0302,,,,Available
+LAP-0303,,,IT Storage Room,Available
+LAP-0304,Noah Sorensen,Human Resources,HQ – Floor 4,Assigned
+LAP-0305,Rowan Santangelo,Information Technology,HQ – Floor 2,Assigned
+LAP-0306,Chloe Lachance,Consulting,Riverside Office,Assigned
+LAP-0307,Celia Petrov,Consulting,Remote / Home Office,Assigned
+LAP-0308,Isla Calloway,Human Resources,IT Storage Room,Assigned
+LAP-0309,Lena Tanaka,Operations,HQ – Floor 3,Assigned
+LAP-0310,,,HQ – Floor 4,Available
+LAP-0311,,,HQ – Floor 3,Available
+LAP-0312,Isla Valdivia,Finance,IT Storage Room,Assigned
+LAP-0313,Talia Abernathy,Sales,HQ – Floor 3,Assigned
+LAP-0314,,,Remote / Home Office,Available
+LAP-0315,Ethan Kessler,Legal,Remote / Home Office,Assigned
+LAP-0316,,,Riverside Office,Available
+LAP-0317,,,IT Storage Room,Available
+LAP-0318,,,HQ – Floor 4,Available
+LAP-0319,,,Riverside Office,Available
+LAP-0320,,,IT Storage Room,Available
+LAP-0321,Hugo Holloway,Consulting,Remote / Home Office,Assigned
+LAP-0322,,,HQ – Floor 4,Available
+LAP-0323,Lucas Rasmussen,Sales,IT Storage Room,Assigned
+LAP-0324,,,HQ – Floor 2,Available
+LAP-0325,Jonah Duarte,Sales,Remote / Home Office,Assigned
+LAP-0326,Isla Castellano,Finance,Riverside Office,Assigned
+LAP-0327,Mateo Pemberton,Finance,HQ – Floor 2,Assigned
+LAP-0328,,,HQ – Floor 2,Available
+LAP-0329,,,HQ – Floor 3,Available
+LAP-0330,Keira Kessler,Operations,HQ – Floor 4,Assigned
+LAP-0331,Chloe Valdivia,Operations,HQ – Floor 4,Assigned
+LAP-0332,Omar Szabo,Legal,Riverside Office,Assigned
+LAP-0333,Dmitri Quint,Consulting,HQ – Floor 2,Assigned
+LAP-0334,Noah Ortiz,Sales,HQ – Floor 4,Assigned
+LAP-0335,Nina Okafor,Operations,HQ – Floor 2,Assigned
+LAP-0336,Freya Kessler,Marketing,IT Storage Room,Assigned
+LAP-0337,Ines Kessler,Human Resources,Remote / Home Office,Assigned
+LAP-0338,,,IT Storage Room,Under maintenance
+LAP-0339,,,Remote / Home Office,Available
+LAP-0340,Freya Oyelaran,Operations,HQ – Floor 2,Assigned
+LAP-0341,,,HQ – Floor 3,Lost
+LAP-0342,,,HQ – Floor 3,Available
+LAP-0343,Dmitri Iyer,Sales,HQ – Floor 3,Assigned
+LAP-0344,Talia Abernathy,Sales,HQ – Floor 3,Assigned
+LAP-0345,,,IT Storage Room,Under maintenance
+LAP-0346,Marcus Duarte,Sales,HQ – Floor 3,Assigned
+LAP-0347,,,IT Storage Room,Available
+LAP-0348,Amara Pemberton,Consulting,HQ – Floor 3,Assigned
+LAP-0349,,,Remote / Home Office,Retired
+LAP-0350,,Operations,IT Storage Room,Assigned
+LAP-0351,Zara Szabo,Consulting,Remote / Home Office,Assigned
+LAP-0352,,,IT Storage Room,Available
+LAP-0353,Mateo Ortiz,Sales,Riverside Office,Assigned
+LAP-0354,,,Remote / Home Office,Available
+LAP-0355,Amara Lachance,Finance,HQ – Floor 3,Assigned
+LAP-0356,,,HQ – Floor 2,Available
+LAP-0357,Mateo Varga,Finance,HQ – Floor 2,Assigned
+LAP-0358,,,HQ – Floor 4,Available
+LAP-0359,,,Riverside Office,Available
+LAP-0360,,,IT Storage Room,Under maintenance
+LAP-0361,Keira Iyer,Consulting,HQ – Floor 3,Assigned
+LAP-0362,Marcus Iyer,Finance,Riverside Office,Assigned
+LAP-0363,Ines Tanaka,Finance,Riverside Office,Assigned
+LAP-0364,Desmond Moreau,Consulting,HQ – Floor 3,Assigned
+LAP-0365,,,Remote / Home Office,Available
+LAP-0366,,Consulting,Riverside Office,Assigned
+LAP-0367,Leah Lindqvist,Consulting,Remote / Home Office,Assigned
+LAP-0368,Zara Szabo,Consulting,HQ – Floor 4,Assigned
+LAP-0369,Ethan Oyelaran,Consulting,Riverside Office,Assigned
+LAP-0370,Caleb Kessler,Legal,IT Storage Room,Assigned
+LAP-0371,Amara Delacroix,Consulting,HQ – Floor 3,Assigned
+LAP-0372,Jasper Ellsworth,Consulting,Riverside Office,Assigned
+LAP-0373,Silas Nakashima,Operations,Remote / Home Office,Assigned
+LAP-0374,Rowan Iyer,Legal,IT Storage Room,Assigned
+LAP-0375,,,IT Storage Room,Available
+LAP-0376,Liam Achterberg,Finance,Remote / Home Office,Assigned
+LAP-0377,,,HQ – Floor 4,Available
+LAP-0378,Rowan Holloway,Operations,HQ – Floor 2,Assigned
+LAP-0379,Priya Tanaka,Consulting,HQ – Floor 2,Assigned
+LAP-0380,,,HQ – Floor 4,Available
+LAP-0381,,,HQ – Floor 2,Available
+LAP-0382,Chloe Valdivia,Operations,Riverside Office,Assigned
+LAP-0383,Ethan Lachance,Sales,HQ – Floor 2,Assigned
+LAP-0384,,,HQ – Floor 3,Available
+LAP-0385,,,IT Storage Room,Available
+LAP-0386,,,HQ – Floor 4,Available
+LAP-0387,,,Riverside Office,Available
+LAP-0388,,,HQ – Floor 3,Retired
+LAP-0389,Keira Bellamy,Marketing,HQ – Floor 4,Assigned
+LAP-0390,Keira Tanaka,Consulting,Remote / Home Office,Assigned
+LAP-0391,,,IT Storage Room,Under maintenance
+LAP-0392,Rowan Santangelo,Information Technology,Remote / Home Office,Assigned
+LAP-0393,Yara Calloway,Consulting,HQ – Floor 3,Assigned
+LAP-0394,,,IT Storage Room,Available
+LAP-0395,Celia Achterberg,Operations,HQ – Floor 4,Assigned
+LAP-0396,,,Remote / Home Office,Available
+LAP-0397,Noah Whitlock,Finance,Remote / Home Office,Assigned
+LAP-0398,Lucas Okafor,Marketing,Remote / Home Office,Assigned
+LAP-0399,,,IT Storage Room,Lost
+LAP-0400,,,HQ – Floor 4,Available
+LAP-0401,,,Remote / Home Office,Lost
+LAP-0402,,,HQ – Floor 3,Available
+LAP-0403,,,IT Storage Room,Under maintenance
+LAP-0404,Silas Sorensen,Consulting,HQ – Floor 4,Assigned
+LAP-0405,,,IT Storage Room,Under maintenance
+LAP-0406,Elena Galloway,Sales,HQ – Floor 4,Assigned
+LAP-0407,Keira Tanaka,Consulting,IT Storage Room,Assigned
+LAP-0408,Mateo Kowalczyk,Consulting,HQ – Floor 3,Assigned
+LAP-0409,Jonah Duarte,Sales,HQ – Floor 4,Assigned
+LAP-0410,,,HQ – Floor 4,Available
+LAP-0411,Maya Rasmussen,Finance,Riverside Office,Assigned
+LAP-0412,Celia Achterberg,Operations,IT Storage Room,Assigned
+LAP-0413,Noah Ortiz,Sales,Riverside Office,Assigned
+LAP-0414,Ethan Kessler,Legal,HQ – Floor 3,Assigned
+LAP-0415,Hugo Ortiz,Consulting,Remote / Home Office,Assigned
+LAP-0416,Tobias Oyelaran,Sales,Remote / Home Office,Assigned
+LAP-0417,Lena Calloway,Finance,Riverside Office,Assigned
+LAP-0418,Caleb Pemberton,Consulting,HQ – Floor 3,Assigned
+LAP-0419,Tobias Kowalczyk,Finance,Remote / Home Office,Assigned
+LAP-0420,Lucas Pemberton,Legal,IT Storage Room,Assigned
+DSK-0001,Mira Duarte,Information Technology,HQ – Floor 4,Assigned
+DSK-0002,Amara Kessler,Consulting,Riverside Office,Assigned
+DSK-0003,Caleb Pemberton,Consulting,HQ – Floor 3,Assigned
+DSK-0004,Hana Oyelaran,Finance,Remote / Home Office,Assigned
+DSK-0005,Lena Iyer,Operations,IT Storage Room,Assigned
+DSK-0006,Celia Sorensen,Legal,IT Storage Room,Assigned
+DSK-0007,Priya Torvik,Legal,IT Storage Room,Assigned
+DSK-0008,,,HQ – Floor 2,Available
+DSK-0009,,,HQ – Floor 2,Available
+DSK-0010,Maya Haddad,Operations,HQ – Floor 4,Assigned
+DSK-0011,,,HQ – Floor 3,Available
+DSK-0012,,Finance,HQ – Floor 3,Assigned
+DSK-0013,,,HQ – Floor 2,Available
+DSK-0014,Rowan Sorensen,Sales,HQ – Floor 2,Assigned
+DSK-0015,,,Remote / Home Office,Available
+DSK-0016,,,HQ – Floor 4,Available
+DSK-0017,Priya Bellamy,Sales,IT Storage Room,Assigned
+DSK-0018,,,HQ – Floor 2,Available
+DSK-0019,Leah Oyelaran,Marketing,HQ – Floor 4,Assigned
+DSK-0020,,,IT Storage Room,Available
+DSK-0021,,,Remote / Home Office,Available
+DSK-0022,,Consulting,Remote / Home Office,Assigned
+DSK-0023,Andre Oyelaran,Legal,HQ – Floor 2,Assigned
+DSK-0024,Sofia Bellamy,Consulting,IT Storage Room,Assigned
+DSK-0025,,,HQ – Floor 2,Available
+DSK-0026,,Sales,HQ – Floor 3,Assigned
+DSK-0027,Elena Lachance,Marketing,IT Storage Room,Assigned
+DSK-0028,,,HQ – Floor 2,Available
+DSK-0029,Dmitri Achterberg,Operations,HQ – Floor 2,Assigned
+DSK-0030,,,HQ – Floor 2,Available
+DSK-0031,Talia Blackwood,Legal,HQ – Floor 2,Assigned
+DSK-0032,Victor Fairweather,Operations,HQ – Floor 2,Assigned
+DSK-0033,,,,Available
+DSK-0034,Caleb Brennan,Legal,HQ – Floor 4,Assigned
+DSK-0035,,,HQ – Floor 4,Available
+DSK-0036,,,HQ – Floor 4,Available
+DSK-0037,Lena Quint,Consulting,Remote / Home Office,Assigned
+DSK-0038,Elena Whitlock,Finance,IT Storage Room,Assigned
+DSK-0039,Zara Delacroix,Sales,HQ – Floor 4,Assigned
+DSK-0040,Maya Quint,Sales,Riverside Office,Assigned
+DSK-0041,,Human Resources,HQ – Floor 2,Assigned
+DSK-0042,Isla Calloway,Human Resources,HQ – Floor 3,Assigned
+DSK-0043,,,HQ – Floor 4,Retired
+DSK-0044,,,HQ – Floor 3,Available
+DSK-0045,,,Remote / Home Office,Available
+DSK-0046,Ines Achterberg,Finance,IT Storage Room,Assigned
+DSK-0047,Hana Lindqvist,Finance,IT Storage Room,Assigned
+DSK-0048,,,HQ – Floor 2,Available
+DSK-0049,Tobias Szabo,Consulting,IT Storage Room,Assigned
+DSK-0050,Lucas Okafor,Marketing,HQ – Floor 2,Assigned
+DSK-0051,Isla Delacroix,Information Technology,HQ – Floor 2,Assigned
+DSK-0052,Liam Fairweather,Consulting,Riverside Office,Assigned
+DSK-0053,,,IT Storage Room,Under maintenance
+DSK-0054,,,,Available
+DSK-0055,Elena Brennan,Marketing,HQ – Floor 3,Assigned
+DSK-0056,Felix Delacroix,Information Technology,HQ – Floor 3,Assigned
+DSK-0057,Hana Quint,Sales,HQ – Floor 3,Assigned
+DSK-0058,Victor Whitlock,Consulting,IT Storage Room,Assigned
+DSK-0059,,,Remote / Home Office,Available
+DSK-0060,,,Remote / Home Office,Lost
+DSK-0061,Tobias Nakashima,Finance,Remote / Home Office,Assigned
+DSK-0062,Sofia Bellamy,Consulting,,Assigned
+DSK-0063,,,Riverside Office,Available
+DSK-0064,,,HQ – Floor 3,Available
+DSK-0065,,,HQ – Floor 2,Available
+DSK-0066,Keira Holloway,Consulting,HQ – Floor 2,Assigned
+DSK-0067,Elena Ortiz,Legal,HQ – Floor 3,Assigned
+DSK-0068,,,Riverside Office,Available
+DSK-0069,,,,Under maintenance
+DSK-0070,Lucas Bellamy,Sales,HQ – Floor 3,Assigned
+DSK-0071,,,IT Storage Room,Available
+DSK-0072,Andre Okafor,Information Technology,HQ – Floor 3,Assigned
+DSK-0073,,,IT Storage Room,Under maintenance
+DSK-0074,,,Riverside Office,Available
+DSK-0075,Zara Whitlock,Operations,HQ – Floor 4,Assigned
+DSK-0076,Talia Mbeki,Consulting,Riverside Office,Assigned
+DSK-0077,,Operations,HQ – Floor 3,Assigned
+DSK-0078,,,Remote / Home Office,Available
+DSK-0079,,,IT Storage Room,Available
+DSK-0080,Ava Tanaka,Consulting,HQ – Floor 2,Assigned
+DSK-0081,Rowan Sorensen,Sales,Remote / Home Office,Assigned
+DSK-0082,,Information Technology,IT Storage Room,Assigned
+DSK-0083,Nina Arrowood,Human Resources,Riverside Office,Assigned
+DSK-0084,,,IT Storage Room,Available
+DSK-0085,,Marketing,Remote / Home Office,Assigned
+DSK-0086,Keira Nakashima,Finance,HQ – Floor 2,Assigned
+DSK-0087,Caleb Quint,Consulting,HQ – Floor 2,Assigned
+DSK-0088,Mira Rasmussen,Sales,HQ – Floor 2,Assigned
+DSK-0089,,,HQ – Floor 4,Available
+DSK-0090,Maya Quint,Sales,Riverside Office,Assigned
+DSK-0091,,,Riverside Office,Available
+DSK-0092,Ava Duarte,Operations,,Assigned
+DSK-0093,Jasper Bellamy,Legal,HQ – Floor 2,Assigned
+DSK-0094,,,IT Storage Room,Under maintenance
+DSK-0095,,,Riverside Office,Available
+DSK-0096,Liam Holloway,Consulting,HQ – Floor 2,Assigned
+DSK-0097,,,HQ – Floor 4,Available
+DSK-0098,Jasper Moreau,Operations,HQ – Floor 4,Assigned
+DSK-0099,,,Remote / Home Office,Available
+DSK-0100,Jonah Haddad,Consulting,IT Storage Room,Assigned
+DSK-0101,Jasper Szabo,Sales,HQ – Floor 3,Assigned
+DSK-0102,Silas Iyer,Human Resources,IT Storage Room,Assigned
+DSK-0103,,,HQ – Floor 3,Available
+DSK-0104,Jonah Haddad,Consulting,HQ – Floor 3,Assigned
+DSK-0105,,,Remote / Home Office,Available
+DSK-0106,Keira Bellamy,Marketing,Riverside Office,Assigned
+DSK-0107,Nina Okafor,Operations,HQ – Floor 4,Assigned
+DSK-0108,Tobias Novak,Consulting,HQ – Floor 3,Assigned
+DSK-0109,Keira Szabo,Marketing,Riverside Office,Assigned
+DSK-0110,Elena Lachance,Marketing,Riverside Office,Assigned
+DSK-0111,,,IT Storage Room,Retired
+DSK-0112,Liam Fairweather,Consulting,HQ – Floor 3,Assigned
+DSK-0113,Mira Sorensen,Consulting,HQ – Floor 3,Assigned
+DSK-0114,,Consulting,HQ – Floor 2,Assigned
+DSK-0115,Lucas Duarte,Finance,HQ – Floor 4,Assigned
+DSK-0116,Andre Galloway,Finance,HQ – Floor 4,Assigned
+DSK-0117,,,Remote / Home Office,Retired
+DSK-0118,Mira Fairweather,Marketing,HQ – Floor 4,Assigned
+DSK-0119,,,HQ – Floor 4,Available
+DSK-0120,Zara Sorensen,Marketing,Remote / Home Office,Assigned
+DSK-0121,Silas Iyer,Human Resources,IT Storage Room,Assigned
+DSK-0122,Dmitri Quint,Consulting,Remote / Home Office,Assigned
+DSK-0123,Talia Okafor,Marketing,Riverside Office,Assigned
+DSK-0124,,Finance,Remote / Home Office,Assigned
+DSK-0125,,,Remote / Home Office,Available
+DSK-0126,Caleb Pemberton,Consulting,HQ – Floor 3,Assigned
+DSK-0127,Chloe Castellano,Information Technology,HQ – Floor 4,Assigned
+DSK-0128,Mira Duarte,Information Technology,Riverside Office,Assigned
+DSK-0129,Priya Blackwood,Sales,HQ – Floor 2,Assigned
+DSK-0130,Ethan Delacroix,Marketing,,Assigned
+DSK-0131,Lena Moreau,Consulting,HQ – Floor 4,Assigned
+DSK-0132,,,IT Storage Room,Under maintenance
+DSK-0133,Jasper Nakashima,Marketing,HQ – Floor 4,Assigned
+DSK-0134,,Information Technology,Remote / Home Office,Assigned
+DSK-0135,Zara Brennan,Finance,HQ – Floor 2,Assigned
+DSK-0136,,,HQ – Floor 3,Available
+DSK-0137,Chloe Valdivia,Operations,HQ – Floor 4,Assigned
+DSK-0138,Zara Szabo,Consulting,HQ – Floor 4,Assigned
+DSK-0139,Lena Szabo,Consulting,IT Storage Room,Assigned
+DSK-0140,,,HQ – Floor 4,Available
+DSK-0141,Lena Quint,Consulting,IT Storage Room,Assigned
+DSK-0142,Sofia Valdivia,Legal,Riverside Office,Assigned
+DSK-0143,Keira Kessler,Operations,Remote / Home Office,Assigned
+DSK-0144,Nina Okafor,Operations,Riverside Office,Assigned
+DSK-0145,Rowan Iyer,Legal,IT Storage Room,Assigned
+DSK-0146,Priya Bellamy,Sales,HQ – Floor 3,Assigned
+DSK-0147,,,Riverside Office,Available
+DSK-0148,,,Remote / Home Office,Available
+DSK-0149,Ethan Nakashima,Information Technology,HQ – Floor 2,Assigned
+DSK-0150,Talia Fairweather,Marketing,Remote / Home Office,Assigned
+MON-0001,,,Riverside Office,Available
+MON-0002,Maya Abernathy,Legal,IT Storage Room,Assigned
+MON-0003,,Marketing,HQ – Floor 2,Assigned
+MON-0004,Isla Kessler,Consulting,HQ – Floor 2,Assigned
+MON-0005,Zara Petrov,Legal,Riverside Office,Assigned
+MON-0006,,,Remote / Home Office,Available
+MON-0007,Leah Petrov,Consulting,IT Storage Room,Assigned
+MON-0008,,,HQ – Floor 2,Available
+MON-0009,,,HQ – Floor 4,Available
+MON-0010,,,IT Storage Room,Available
+MON-0011,,,Remote / Home Office,Available
+MON-0012,Caleb Pemberton,Consulting,IT Storage Room,Assigned
+MON-0013,,,HQ – Floor 4,Available
+MON-0014,Ava Brennan,Human Resources,,Assigned
+MON-0015,,,HQ – Floor 2,Available
+MON-0016,Maya Abernathy,Legal,HQ – Floor 4,Assigned
+MON-0017,Yara Varga,Human Resources,Remote / Home Office,Assigned
+MON-0018,Tobias Quint,Consulting,HQ – Floor 2,Assigned
+MON-0019,Ava Abernathy,Consulting,Remote / Home Office,Assigned
+MON-0020,Maya Blackwood,Operations,IT Storage Room,Assigned
+MON-0021,Elena Brennan,Marketing,Remote / Home Office,Assigned
+MON-0022,Keira Iyer,Consulting,HQ – Floor 3,Assigned
+MON-0023,Lena Tanaka,Operations,Riverside Office,Assigned
+MON-0024,,Finance,IT Storage Room,Assigned
+MON-0025,Chloe Kessler,Information Technology,HQ – Floor 3,Assigned
+MON-0026,,,HQ – Floor 4,Available
+MON-0027,,,,Available
+MON-0028,Caleb Santangelo,Sales,HQ – Floor 2,Assigned
+MON-0029,Mateo Okafor,Marketing,IT Storage Room,Assigned
+MON-0030,Chloe Castellano,Information Technology,HQ – Floor 3,Assigned
+MON-0031,Rafael Quint,Sales,HQ – Floor 2,Assigned
+MON-0032,Priya Pemberton,Marketing,HQ – Floor 2,Assigned
+MON-0033,,,IT Storage Room,Retired
+MON-0034,Rowan Moreau,Consulting,Riverside Office,Assigned
+MON-0035,Lucas Bellamy,Sales,Remote / Home Office,Assigned
+MON-0036,Jonah Duarte,Sales,Remote / Home Office,Assigned
+MON-0037,,,Riverside Office,Available
+MON-0038,Sofia Ellsworth,Consulting,IT Storage Room,Assigned
+MON-0039,Mateo Arrowood,Finance,Riverside Office,Assigned
+MON-0040,,,Riverside Office,Available
+MON-0041,Yara Mbeki,Finance,Riverside Office,Assigned
+MON-0042,Lena Kowalczyk,Finance,HQ – Floor 3,Assigned
+MON-0043,Ines Kessler,Human Resources,HQ – Floor 4,Assigned
+MON-0044,,,Remote / Home Office,Available
+MON-0045,Jonah Marchetti,Finance,HQ – Floor 4,Assigned
+MON-0046,Caleb Sorensen,Consulting,Riverside Office,Assigned
+MON-0047,Chloe Valdivia,Operations,IT Storage Room,Assigned
+MON-0048,,,Riverside Office,Available
+MON-0049,,Operations,HQ – Floor 3,Assigned
+MON-0050,,,HQ – Floor 2,Available
+MON-0051,,,Remote / Home Office,Available
+MON-0052,Hana Quint,Sales,HQ – Floor 3,Assigned
+MON-0053,,,HQ – Floor 4,Available
+MON-0054,Mira Valdivia,Consulting,IT Storage Room,Assigned
+MON-0055,Rafael Quint,Sales,IT Storage Room,Assigned
+MON-0056,Elena Whitlock,Finance,HQ – Floor 4,Assigned
+MON-0057,Marcus Iyer,Finance,IT Storage Room,Assigned
+MON-0058,,,IT Storage Room,Available
+MON-0059,,,Remote / Home Office,Retired
+MON-0060,,,IT Storage Room,Under maintenance
+MON-0061,Ava Oyelaran,Human Resources,HQ – Floor 2,Assigned
+MON-0062,Tobias Oyelaran,Sales,HQ – Floor 2,Assigned
+MON-0063,Maya Iyer,Legal,HQ – Floor 2,Assigned
+MON-0064,,,IT Storage Room,Under maintenance
+MON-0065,Priya Bellamy,Sales,Riverside Office,Assigned
+MON-0066,,,HQ – Floor 4,Available
+MON-0067,Keira Mbeki,Consulting,HQ – Floor 2,Assigned
+MON-0068,,,IT Storage Room,Under maintenance
+MON-0069,Freya Blackwood,Sales,IT Storage Room,Assigned
+MON-0070,,,Remote / Home Office,Available
+MON-0071,,,Riverside Office,Available
+MON-0072,,,Riverside Office,Available
+MON-0073,,,IT Storage Room,Available
+MON-0074,Keira Varga,Sales,Remote / Home Office,Assigned
+MON-0075,,,HQ – Floor 2,Available
+MON-0076,Hugo Tanaka,Human Resources,Remote / Home Office,Assigned
+MON-0077,Victor Fairweather,Operations,HQ – Floor 4,Assigned
+MON-0078,Priya Duarte,Consulting,HQ – Floor 3,Assigned
+MON-0079,Mateo Tanaka,Operations,IT Storage Room,Assigned
+MON-0080,Nina Moreau,Human Resources,IT Storage Room,Assigned
+MON-0081,Yara Moreau,Sales,HQ – Floor 2,Assigned
+MON-0082,Andre Kessler,Human Resources,HQ – Floor 3,Assigned
+MON-0083,,,HQ – Floor 3,Lost
+MON-0084,,,Remote / Home Office,Available
+MON-0085,Omar Szabo,Legal,IT Storage Room,Assigned
+MON-0086,Talia Kessler,Consulting,IT Storage Room,Assigned
+MON-0087,Yara Torvik,Consulting,HQ – Floor 2,Assigned
+MON-0088,,,HQ – Floor 4,Available
+MON-0089,,,Remote / Home Office,Retired
+MON-0090,,,HQ – Floor 2,Available
+MON-0091,,,HQ – Floor 2,Available
+MON-0092,Isla Castellano,Finance,HQ – Floor 3,Assigned
+MON-0093,Hana Santangelo,Human Resources,HQ – Floor 2,Assigned
+MON-0094,Ava Brennan,Human Resources,HQ – Floor 3,Assigned
+MON-0095,,,HQ – Floor 2,Available
+MON-0096,,,HQ – Floor 4,Lost
+MON-0097,Desmond Varga,Sales,Riverside Office,Assigned
+MON-0098,,,Remote / Home Office,Available
+MON-0099,Andre Oyelaran,Legal,HQ – Floor 4,Assigned
+MON-0100,,,IT Storage Room,Under maintenance
+MON-0101,Hugo Ellsworth,Finance,HQ – Floor 3,Assigned
+MON-0102,Ines Ellsworth,Marketing,IT Storage Room,Assigned
+MON-0103,Noah Ortiz,Sales,Riverside Office,Assigned
+MON-0104,Rowan Whitlock,Consulting,IT Storage Room,Assigned
+MON-0105,,,,Available
+MON-0106,Andre Novak,Finance,Riverside Office,Assigned
+MON-0107,,,HQ – Floor 2,Retired
+MON-0108,,,Riverside Office,Retired
+MON-0109,Caleb Quint,Consulting,Riverside Office,Assigned
+MON-0110,,,Riverside Office,Available
+MON-0111,,,Riverside Office,Retired
+MON-0112,,,,Available
+MON-0113,Felix Delacroix,Information Technology,HQ – Floor 3,Assigned
+MON-0114,Jasper Iyer,Human Resources,HQ – Floor 3,Assigned
+MON-0115,,,IT Storage Room,Available
+MON-0116,,,HQ – Floor 4,Available
+MON-0117,Rowan Holloway,Operations,,Assigned
+MON-0118,Caleb Quint,Consulting,Riverside Office,Assigned
+MON-0119,Ines Ellsworth,Marketing,HQ – Floor 3,Assigned
+MON-0120,Mateo Delacroix,Consulting,IT Storage Room,Assigned
+MON-0121,,,Riverside Office,Available
+MON-0122,Rafael Okafor,Consulting,IT Storage Room,Assigned
+MON-0123,Ethan Torvik,Consulting,Remote / Home Office,Assigned
+MON-0124,Lena Arrowood,Marketing,Remote / Home Office,Assigned
+MON-0125,Lena Arrowood,Marketing,IT Storage Room,Assigned
+MON-0126,,,IT Storage Room,Under maintenance
+MON-0127,,,IT Storage Room,Under maintenance
+MON-0128,Rafael Valdivia,Finance,Remote / Home Office,Assigned
+MON-0129,Marcus Tanaka,Finance,Riverside Office,Assigned
+MON-0130,Silas Ortiz,Consulting,Remote / Home Office,Assigned
+MON-0131,Hugo Tanaka,Human Resources,IT Storage Room,Assigned
+MON-0132,Dmitri Oyelaran,Information Technology,HQ – Floor 2,Assigned
+MON-0133,,,IT Storage Room,Under maintenance
+MON-0134,,,IT Storage Room,Under maintenance
+MON-0135,,Operations,Remote / Home Office,Assigned
+MON-0136,,,Riverside Office,Available
+MON-0137,Amara Szabo,Consulting,IT Storage Room,Assigned
+MON-0138,Desmond Duarte,Consulting,Remote / Home Office,Assigned
+MON-0139,Yara Marchetti,Marketing,Riverside Office,Assigned
+MON-0140,,,HQ – Floor 2,Retired
+MON-0141,Ethan Tanaka,Information Technology,,Assigned
+MON-0142,,,IT Storage Room,Under maintenance
+MON-0143,Priya Duarte,Consulting,HQ – Floor 2,Assigned
+MON-0144,Hana Lindqvist,Finance,Riverside Office,Assigned
+MON-0145,Amara Lachance,Finance,,Assigned
+MON-0146,,,HQ – Floor 3,Available
+MON-0147,,,HQ – Floor 3,Lost
+MON-0148,,,HQ – Floor 2,Available
+MON-0149,,Consulting,Riverside Office,Assigned
+MON-0150,Nina Arrowood,Human Resources,Riverside Office,Assigned
+MON-0151,Victor Tanaka,Sales,HQ – Floor 3,Assigned
+MON-0152,Nina Kowalczyk,Legal,HQ – Floor 3,Assigned
+MON-0153,Lena Tanaka,Operations,Remote / Home Office,Assigned
+MON-0154,,,HQ – Floor 2,Retired
+MON-0155,Isla Delacroix,Information Technology,Riverside Office,Assigned
+MON-0156,Priya Bellamy,Sales,HQ – Floor 4,Assigned
+MON-0157,,Consulting,HQ – Floor 3,Assigned
+MON-0158,Mateo Okafor,Marketing,HQ – Floor 3,Assigned
+MON-0159,,,HQ – Floor 3,Available
+MON-0160,,,IT Storage Room,Available
+MON-0161,Rowan Castellano,Consulting,IT Storage Room,Assigned
+MON-0162,Rowan Tanaka,Legal,HQ – Floor 2,Assigned
+MON-0163,,,HQ – Floor 4,Available
+MON-0164,,,Riverside Office,Available
+MON-0165,,,Riverside Office,Lost
+MON-0166,Dmitri Oyelaran,Information Technology,Remote / Home Office,Assigned
+MON-0167,,,HQ – Floor 4,Available
+MON-0168,,Consulting,HQ – Floor 4,Assigned
+MON-0169,Liam Holloway,Consulting,,Assigned
+MON-0170,,,HQ – Floor 4,Available
+MON-0171,,,IT Storage Room,Under maintenance
+MON-0172,Zara Ellsworth,Consulting,Remote / Home Office,Assigned
+MON-0173,Amara Delacroix,Consulting,Remote / Home Office,Assigned
+MON-0174,,,HQ – Floor 4,Lost
+MON-0175,,,IT Storage Room,Retired
+MON-0176,Andre Kessler,Human Resources,HQ – Floor 4,Assigned
+MON-0177,Dmitri Quint,Consulting,Remote / Home Office,Assigned
+MON-0178,Tobias Kowalczyk,Finance,HQ – Floor 3,Assigned
+MON-0179,,,IT Storage Room,Under maintenance
+MON-0180,Andre Holloway,Marketing,Remote / Home Office,Assigned
+MON-0181,,Consulting,HQ – Floor 2,Assigned
+MON-0182,,,Remote / Home Office,Available
+MON-0183,,,HQ – Floor 3,Available
+MON-0184,Jasper Iyer,Human Resources,HQ – Floor 2,Assigned
+MON-0185,,,IT Storage Room,Under maintenance
+MON-0186,Desmond Duarte,Consulting,IT Storage Room,Assigned
+MON-0187,Mira Fairweather,Marketing,IT Storage Room,Assigned
+MON-0188,,,Riverside Office,Available
+MON-0189,Desmond Brennan,Information Technology,Remote / Home Office,Assigned
+MON-0190,,,Remote / Home Office,Available
+MON-0191,,,HQ – Floor 2,Available
+MON-0192,Dmitri Abernathy,Information Technology,,Assigned
+MON-0193,,,IT Storage Room,Under maintenance
+MON-0194,Dmitri Santangelo,Consulting,IT Storage Room,Assigned
+MON-0195,,,Remote / Home Office,Available
+MON-0196,,,IT Storage Room,Under maintenance
+MON-0197,,,HQ – Floor 3,Available
+MON-0198,,,Riverside Office,Available
+MON-0199,,,HQ – Floor 4,Available
+MON-0200,,,Riverside Office,Available
+MON-0201,,,Riverside Office,Retired
+MON-0202,Celia Ortiz,Legal,HQ – Floor 3,Assigned
+MON-0203,Caleb Kessler,Legal,Remote / Home Office,Assigned
+MON-0204,Priya Valdivia,Finance,HQ – Floor 3,Assigned
+MON-0205,,,Riverside Office,Available
+MON-0206,Mateo Arrowood,Finance,HQ – Floor 3,Assigned
+MON-0207,,,IT Storage Room,Under maintenance
+MON-0208,,,Riverside Office,Lost
+MON-0209,Freya Novak,Finance,HQ – Floor 2,Assigned
+MON-0210,,,IT Storage Room,Under maintenance
+MON-0211,,,HQ – Floor 3,Available
+MON-0212,,,Riverside Office,Available
+MON-0213,,Information Technology,HQ – Floor 3,Assigned
+MON-0214,,,IT Storage Room,Under maintenance
+MON-0215,,Finance,HQ – Floor 2,Assigned
+MON-0216,Andre Kowalczyk,Sales,HQ – Floor 3,Assigned
+MON-0217,,,,Available
+MON-0218,Caleb Santangelo,Sales,HQ – Floor 3,Assigned
+MON-0219,Yara Calloway,Consulting,HQ – Floor 4,Assigned
+MON-0220,,Marketing,HQ – Floor 3,Assigned
+MON-0221,Ines Santangelo,Legal,Remote / Home Office,Assigned
+MON-0222,,,HQ – Floor 2,Available
+MON-0223,,,,Available
+MON-0224,,,,Available
+MON-0225,Keira Szabo,Marketing,IT Storage Room,Assigned
+MON-0226,Chloe Kessler,Information Technology,HQ – Floor 4,Assigned
+MON-0227,,,Remote / Home Office,Lost
+MON-0228,Jonah Novak,Consulting,Riverside Office,Assigned
+MON-0229,Jonah Novak,Consulting,HQ – Floor 2,Assigned
+MON-0230,Isla Delacroix,Information Technology,HQ – Floor 3,Assigned
+MON-0231,Lucas Duarte,Finance,HQ – Floor 3,Assigned
+MON-0232,Ava Brennan,Human Resources,Riverside Office,Assigned
+MON-0233,Hugo Valdivia,Sales,HQ – Floor 2,Assigned
+MON-0234,,,Remote / Home Office,Available
+MON-0235,Noah Ellsworth,Consulting,HQ – Floor 3,Assigned
+MON-0236,Dmitri Santangelo,Consulting,IT Storage Room,Assigned
+MON-0237,Yara Moreau,Sales,HQ – Floor 3,Assigned
+MON-0238,,Finance,HQ – Floor 4,Assigned
+MON-0239,,,IT Storage Room,Under maintenance
+MON-0240,,Operations,HQ – Floor 2,Assigned
+MON-0241,,,HQ – Floor 2,Retired
+MON-0242,,,HQ – Floor 3,Available
+MON-0243,Rafael Iyer,Consulting,HQ – Floor 4,Assigned
+MON-0244,Liam Nakashima,Consulting,IT Storage Room,Assigned
+MON-0245,Tobias Kowalczyk,Finance,HQ – Floor 2,Assigned
+MON-0246,Lucas Rasmussen,Sales,IT Storage Room,Assigned
+MON-0247,Victor Szabo,Consulting,HQ – Floor 2,Assigned
+MON-0248,Ava Duarte,Operations,HQ – Floor 3,Assigned
+MON-0249,,,IT Storage Room,Available
+MON-0250,,,HQ – Floor 3,Lost
+MON-0251,,,HQ – Floor 2,Available
+MON-0252,Silas Nakashima,Operations,HQ – Floor 4,Assigned
+MON-0253,,,Riverside Office,Available
+MON-0254,,,HQ – Floor 3,Retired
+MON-0255,Priya Bellamy,Sales,Riverside Office,Assigned
+MON-0256,,,IT Storage Room,Available
+MON-0257,,Marketing,HQ – Floor 3,Assigned
+MON-0258,Talia Lindqvist,Marketing,HQ – Floor 4,Assigned
+MON-0259,Keira Mbeki,Consulting,HQ – Floor 4,Assigned
+MON-0260,,,Remote / Home Office,Available
+MON-0261,,,IT Storage Room,Available
+MON-0262,Sofia Lachance,Finance,HQ – Floor 4,Assigned
+MON-0263,Nina Okafor,Operations,HQ – Floor 2,Assigned
+MON-0264,Rowan Castellano,Consulting,IT Storage Room,Assigned
+MON-0265,Rowan Iyer,Legal,Remote / Home Office,Assigned
+MON-0266,,Consulting,Remote / Home Office,Assigned
+MON-0267,,,IT Storage Room,Retired
+MON-0268,Rowan Whitlock,Consulting,Riverside Office,Assigned
+MON-0269,Rowan Tanaka,Legal,Riverside Office,Assigned
+MON-0270,Zara Petrov,Legal,HQ – Floor 4,Assigned
+MON-0271,Amara Lachance,Finance,HQ – Floor 4,Assigned
+MON-0272,Tobias Calloway,Legal,,Assigned
+MON-0273,Ines Brennan,Consulting,Remote / Home Office,Assigned
+MON-0274,Lena Quint,Consulting,IT Storage Room,Assigned
+MON-0275,Ines Varga,Information Technology,Riverside Office,Assigned
+MON-0276,Ines Ellsworth,Marketing,HQ – Floor 3,Assigned
+MON-0277,,,HQ – Floor 4,Available
+MON-0278,Hugo Brennan,Finance,HQ – Floor 2,Assigned
+MON-0279,Zara Petrov,Legal,Riverside Office,Assigned
+MON-0280,Ethan Haddad,Consulting,Riverside Office,Assigned
+MON-0281,,,Riverside Office,Available
+MON-0282,Ava Abernathy,Consulting,IT Storage Room,Assigned
+MON-0283,,,IT Storage Room,Retired
+MON-0284,Ava Brennan,Human Resources,Remote / Home Office,Assigned
+MON-0285,Rowan Lindqvist,Information Technology,Remote / Home Office,Assigned
+MON-0286,Liam Valdivia,Consulting,IT Storage Room,Assigned
+MON-0287,,,Remote / Home Office,Available
+MON-0288,,,HQ – Floor 3,Available
+MON-0289,,,Remote / Home Office,Available
+MON-0290,,,Remote / Home Office,Available
+MON-0291,,Consulting,HQ – Floor 4,Assigned
+MON-0292,,,IT Storage Room,Available
+MON-0293,,,Riverside Office,Lost
+MON-0294,,,Remote / Home Office,Available
+MON-0295,,,HQ – Floor 3,Available
+MON-0296,,,HQ – Floor 2,Available
+MON-0297,,,HQ – Floor 4,Available
+MON-0298,,Operations,HQ – Floor 4,Assigned
+MON-0299,,,Riverside Office,Available
+MON-0300,,,Remote / Home Office,Available
+MON-0301,,,Remote / Home Office,Available
+MON-0302,Chloe Castellano,Information Technology,Riverside Office,Assigned
+MON-0303,,,HQ – Floor 3,Available
+MON-0304,Rowan Lindqvist,Information Technology,HQ – Floor 3,Assigned
+MON-0305,Hugo Kessler,Marketing,HQ – Floor 4,Assigned
+MON-0306,Ethan Kessler,Legal,HQ – Floor 3,Assigned
+MON-0307,,,IT Storage Room,Under maintenance
+MON-0308,,Consulting,Riverside Office,Assigned
+MON-0309,,,HQ – Floor 2,Available
+MON-0310,Marcus Ortiz,Legal,HQ – Floor 3,Assigned
+MON-0311,Priya Lachance,Sales,IT Storage Room,Assigned
+MON-0312,,,IT Storage Room,Available
+MON-0313,,,HQ – Floor 4,Available
+MON-0314,Elena Petrov,Consulting,IT Storage Room,Assigned
+MON-0315,Marcus Tanaka,Finance,Riverside Office,Assigned
+MON-0316,Omar Szabo,Legal,HQ – Floor 2,Assigned
+MON-0317,Mateo Marchetti,Sales,,Assigned
+MON-0318,,,HQ – Floor 2,Available
+MON-0319,Omar Achterberg,Consulting,IT Storage Room,Assigned
+MON-0320,Freya Blackwood,Sales,IT Storage Room,Assigned
+MON-0321,Maya Quint,Sales,HQ – Floor 2,Assigned
+MON-0322,Jonah Novak,Consulting,Riverside Office,Assigned
+MON-0323,Maya Mbeki,Finance,Remote / Home Office,Assigned
+MON-0324,Lucas Delacroix,Finance,HQ – Floor 4,Assigned
+MON-0325,,,HQ – Floor 4,Retired
+MON-0326,Andre Rasmussen,Consulting,HQ – Floor 2,Assigned
+MON-0327,,,IT Storage Room,Available
+MON-0328,Rowan Lindqvist,Information Technology,Riverside Office,Assigned
+MON-0329,Celia Lindqvist,Operations,HQ – Floor 3,Assigned
+MON-0330,Desmond Mbeki,Operations,Remote / Home Office,Assigned
+PHN-0001,Rowan Petrov,Legal,IT Storage Room,Assigned
+PHN-0002,,,HQ – Floor 3,Available
+PHN-0003,,,HQ – Floor 4,Available
+PHN-0004,,,IT Storage Room,Available
+PHN-0005,,Sales,Remote / Home Office,Assigned
+PHN-0006,Felix Achterberg,Sales,IT Storage Room,Assigned
+PHN-0007,Priya Torvik,Legal,Remote / Home Office,Assigned
+PHN-0008,Mira Calloway,Human Resources,Riverside Office,Assigned
+PHN-0009,,,HQ – Floor 4,Available
+PHN-0010,Desmond Mbeki,Operations,Riverside Office,Assigned
+PHN-0011,Amara Torvik,Consulting,Remote / Home Office,Assigned
+PHN-0012,Ava Oyelaran,Human Resources,HQ – Floor 3,Assigned
+PHN-0013,Rafael Okafor,Consulting,HQ – Floor 2,Assigned
+PHN-0014,Priya Duarte,Consulting,HQ – Floor 2,Assigned
+PHN-0015,,,Remote / Home Office,Available
+PHN-0016,Mira Calloway,Human Resources,Remote / Home Office,Assigned
+PHN-0017,,,HQ – Floor 3,Available
+PHN-0018,Freya Blackwood,Sales,Riverside Office,Assigned
+PHN-0019,,Legal,HQ – Floor 3,Assigned
+PHN-0020,,Consulting,HQ – Floor 4,Assigned
+PHN-0021,Freya Kessler,Marketing,Remote / Home Office,Assigned
+PHN-0022,,Legal,IT Storage Room,Assigned
+PHN-0023,Hana Rasmussen,Sales,Remote / Home Office,Assigned
+PHN-0024,Dmitri Varga,Sales,IT Storage Room,Assigned
+PHN-0025,,,IT Storage Room,Available
+PHN-0026,Ines Santangelo,Legal,Riverside Office,Assigned
+PHN-0027,Chloe Castellano,Information Technology,HQ – Floor 2,Assigned
+PHN-0028,,,IT Storage Room,Available
+PHN-0029,Ethan Iyer,Consulting,HQ – Floor 4,Assigned
+PHN-0030,,,HQ – Floor 2,Available
+PHN-0031,Desmond Mbeki,Operations,IT Storage Room,Assigned
+PHN-0032,Mateo Kowalczyk,Consulting,Remote / Home Office,Assigned
+PHN-0033,,,IT Storage Room,Available
+PHN-0034,Rowan Duarte,Human Resources,Remote / Home Office,Assigned
+PHN-0035,,,IT Storage Room,Available
+PHN-0036,Isla Calloway,Human Resources,HQ – Floor 4,Assigned
+PHN-0037,,Consulting,HQ – Floor 3,Assigned
+PHN-0038,,,HQ – Floor 3,Available
+PHN-0039,Freya Haddad,Human Resources,Remote / Home Office,Assigned
+PHN-0040,,,HQ – Floor 3,Available
+PHN-0041,,,Remote / Home Office,Available
+PHN-0042,Caleb Iyer,Marketing,HQ – Floor 2,Assigned
+PHN-0043,Chloe Lachance,Consulting,Remote / Home Office,Assigned
+PHN-0044,,,Remote / Home Office,Available
+PHN-0045,,,Riverside Office,Available
+PHN-0046,,,HQ – Floor 3,Available
+PHN-0047,Amara Szabo,Consulting,Riverside Office,Assigned
+PHN-0048,Amara Lachance,Finance,Remote / Home Office,Assigned
+PHN-0049,Liam Valdivia,Consulting,HQ – Floor 2,Assigned
+PHN-0050,Hugo Tanaka,Human Resources,Remote / Home Office,Assigned
+PHN-0051,Zara Torvik,Marketing,Remote / Home Office,Assigned
+PHN-0052,,,IT Storage Room,Under maintenance
+PHN-0053,,,IT Storage Room,Available
+PHN-0054,Andre Kowalczyk,Sales,IT Storage Room,Assigned
+PHN-0055,Ethan Oyelaran,Consulting,HQ – Floor 3,Assigned
+PHN-0056,Talia Santangelo,Information Technology,HQ – Floor 4,Assigned
+PHN-0057,,,HQ – Floor 2,Available
+PHN-0058,,,IT Storage Room,Available
+PHN-0059,Hana Arrowood,Consulting,IT Storage Room,Assigned
+PHN-0060,Victor Marchetti,Finance,HQ – Floor 4,Assigned
+PHN-0061,Noah Ortiz,Sales,HQ – Floor 2,Assigned
+PHN-0062,,,IT Storage Room,Under maintenance
+PHN-0063,,,HQ – Floor 4,Available
+PHN-0064,Rafael Quint,Sales,Riverside Office,Assigned
+PHN-0065,,,IT Storage Room,Available
+PHN-0066,,,IT Storage Room,Available
+PHN-0067,Jonah Haddad,Consulting,HQ – Floor 3,Assigned
+PHN-0068,Mira Sorensen,Consulting,,Assigned
+PHN-0069,Tobias Brennan,Operations,Riverside Office,Assigned
+PHN-0070,Maya Holloway,Finance,Riverside Office,Assigned
+PHN-0071,,,Remote / Home Office,Lost
+PHN-0072,Yara Delacroix,Sales,HQ – Floor 2,Assigned
+PHN-0073,,Marketing,HQ – Floor 4,Assigned
+PHN-0074,,,Remote / Home Office,Available
+PHN-0075,,,HQ – Floor 2,Available
+PHN-0076,,,HQ – Floor 3,Available
+PHN-0077,Noah Iyer,Consulting,IT Storage Room,Assigned
+PHN-0078,,,IT Storage Room,Under maintenance
+PHN-0079,,,Riverside Office,Available
+PHN-0080,Maya Haddad,Operations,Riverside Office,Assigned
+PHN-0081,Mateo Haddad,Marketing,Remote / Home Office,Assigned
+PHN-0082,Jonah Pemberton,Finance,HQ – Floor 2,Assigned
+PHN-0083,Jonah Brennan,Marketing,Remote / Home Office,Assigned
+PHN-0084,Maya Quint,Sales,IT Storage Room,Assigned
+PHN-0085,Hugo Valdivia,Sales,HQ – Floor 4,Assigned
+PHN-0086,,,Riverside Office,Available
+PHN-0087,,,HQ – Floor 3,Lost
+PHN-0088,,,IT Storage Room,Under maintenance
+PHN-0089,Amara Mbeki,Marketing,HQ – Floor 3,Assigned
+PHN-0090,Rafael Okafor,Consulting,Remote / Home Office,Assigned
+PHN-0091,Elena Lachance,Marketing,HQ – Floor 3,Assigned
+PHN-0092,,,IT Storage Room,Available
+PHN-0093,,,Riverside Office,Available
+PHN-0094,,,Remote / Home Office,Available
+PHN-0095,,,IT Storage Room,Under maintenance
+PHN-0096,Jonah Duarte,Sales,,Assigned
+PHN-0097,,Consulting,IT Storage Room,Assigned
+PHN-0098,,,HQ – Floor 3,Available
+PHN-0099,Caleb Lindqvist,Consulting,Remote / Home Office,Assigned
+PHN-0100,Desmond Duarte,Consulting,HQ – Floor 2,Assigned
+PHN-0101,,,HQ – Floor 2,Available
+PHN-0102,Celia Achterberg,Operations,HQ – Floor 3,Assigned
+PHN-0103,,,HQ – Floor 3,Available
+PHN-0104,Caleb Arrowood,Consulting,HQ – Floor 3,Assigned
+PHN-0105,Keira Santangelo,Information Technology,HQ – Floor 2,Assigned
+PHN-0106,,,IT Storage Room,Available
+PHN-0107,Silas Sorensen,Consulting,Riverside Office,Assigned
+PHN-0108,,,IT Storage Room,Under maintenance
+PHN-0109,,,Riverside Office,Retired
+PHN-0110,,,HQ – Floor 2,Available
+PHN-0111,,,,Available
+PHN-0112,Freya Novak,Finance,HQ – Floor 3,Assigned
+PHN-0113,Omar Achterberg,Consulting,HQ – Floor 3,Assigned
+PHN-0114,,,HQ – Floor 2,Available
+PHN-0115,Dmitri Varga,Sales,HQ – Floor 3,Assigned
+PHN-0116,,,Remote / Home Office,Available
+PHN-0117,,,IT Storage Room,Available
+PHN-0118,,,IT Storage Room,Available
+PHN-0119,,,IT Storage Room,Lost
+PHN-0120,,,IT Storage Room,Available
+PHN-0121,Victor Nakashima,Sales,HQ – Floor 3,Assigned
+PHN-0122,Tobias Quint,Consulting,HQ – Floor 3,Assigned
+PHN-0123,,,IT Storage Room,Under maintenance
+PHN-0124,,,HQ – Floor 3,Available
+PHN-0125,Tobias Iyer,Consulting,IT Storage Room,Assigned
+PHN-0126,,,HQ – Floor 3,Available
+PHN-0127,Amara Kessler,Consulting,Riverside Office,Assigned
+PHN-0128,,,HQ – Floor 4,Available
+PHN-0129,,,HQ – Floor 3,Available
+PHN-0130,,,IT Storage Room,Available
+PHN-0131,Celia Petrov,Consulting,Remote / Home Office,Assigned
+PHN-0132,,,IT Storage Room,Available
+PHN-0133,Hugo Achterberg,Consulting,Remote / Home Office,Assigned
+PHN-0134,Liam Valdivia,Consulting,Remote / Home Office,Assigned
+PHN-0135,,,HQ – Floor 4,Available
+PHN-0136,,,HQ – Floor 4,Available
+PHN-0137,Omar Tanaka,Consulting,,Assigned
+PHN-0138,,,HQ – Floor 2,Available
+PHN-0139,,,IT Storage Room,Under maintenance
+PHN-0140,Hugo Brennan,Finance,Riverside Office,Assigned
+PHN-0141,,Sales,Riverside Office,Assigned
+PHN-0142,,,Remote / Home Office,Available
+PHN-0143,Elena Kowalczyk,Sales,Remote / Home Office,Assigned
+PHN-0144,Isla Brennan,Consulting,HQ – Floor 2,Assigned
+PHN-0145,,,HQ – Floor 4,Available
+PHN-0146,,,Remote / Home Office,Available
+PHN-0147,Jonah Delacroix,Consulting,HQ – Floor 2,Assigned
+PHN-0148,Nina Castellano,Consulting,HQ – Floor 3,Assigned
+PHN-0149,,,Riverside Office,Available
+PHN-0150,Ethan Lachance,Sales,IT Storage Room,Assigned
+PHN-0151,,,IT Storage Room,Under maintenance
+PHN-0152,Amara Torvik,Consulting,Remote / Home Office,Assigned
+PHN-0153,Isla Castellano,Finance,Riverside Office,Assigned
+PHN-0154,Celia Marchetti,Finance,IT Storage Room,Assigned
+PHN-0155,,,HQ – Floor 3,Available
+PHN-0156,Dmitri Abernathy,Information Technology,HQ – Floor 2,Assigned
+PHN-0157,,,IT Storage Room,Available
+PHN-0158,,,IT Storage Room,Retired
+PHN-0159,Dmitri Abernathy,Information Technology,Riverside Office,Assigned
+PHN-0160,,,HQ – Floor 2,Available
+PHN-0161,,Consulting,HQ – Floor 2,Assigned
+PHN-0162,,,HQ – Floor 2,Available
+PHN-0163,Marcus Novak,Consulting,IT Storage Room,Assigned
+PHN-0164,Victor Santangelo,Information Technology,HQ – Floor 4,Assigned
+PHN-0165,,,HQ – Floor 3,Available
+PHN-0166,Talia Torvik,Consulting,HQ – Floor 3,Assigned
+PHN-0167,Keira Bellamy,Marketing,,Assigned
+PHN-0168,Noah Arrowood,Information Technology,HQ – Floor 2,Assigned
+PHN-0169,Jasper Oyelaran,Consulting,Riverside Office,Assigned
+PHN-0170,Elena Petrov,Consulting,Riverside Office,Assigned
+PHN-0171,,,IT Storage Room,Available
+PHN-0172,,,IT Storage Room,Available
+PHN-0173,Chloe Calloway,Consulting,Remote / Home Office,Assigned
+PHN-0174,,,IT Storage Room,Under maintenance
+PHN-0175,Isla Kessler,Consulting,Riverside Office,Assigned
+PHN-0176,,,IT Storage Room,Available
+PHN-0177,Lucas Nakashima,Consulting,Remote / Home Office,Assigned
+PHN-0178,Sofia Iyer,Finance,HQ – Floor 4,Assigned
+PHN-0179,,,HQ – Floor 4,Available
+PHN-0180,,,Remote / Home Office,Available
+PHN-0181,,,,Available
+PHN-0182,Nina Kessler,Consulting,IT Storage Room,Assigned
+PHN-0183,Freya Blackwood,Sales,HQ – Floor 4,Assigned
+PHN-0184,Tobias Calloway,Legal,HQ – Floor 3,Assigned
+PHN-0185,Lucas Nakashima,Consulting,Riverside Office,Assigned
+PHN-0186,,,HQ – Floor 3,Available
+PHN-0187,Ava Brennan,Human Resources,IT Storage Room,Assigned
+PHN-0188,,,IT Storage Room,Available
+PHN-0189,,,,Lost
+PHN-0190,,,HQ – Floor 3,Available
+PHN-0191,Amara Pemberton,Consulting,HQ – Floor 4,Assigned
+PHN-0192,Chloe Calloway,Consulting,HQ – Floor 2,Assigned
+PHN-0193,Noah Whitlock,Finance,IT Storage Room,Assigned
+PHN-0194,,,,Available
+PHN-0195,,,HQ – Floor 2,Retired
+PHN-0196,,,HQ – Floor 4,Available
+PHN-0197,,,HQ – Floor 2,Available
+PHN-0198,,,HQ – Floor 4,Available
+PHN-0199,Rowan Santangelo,Information Technology,HQ – Floor 2,Assigned
+PHN-0200,Desmond Varga,Sales,HQ – Floor 2,Assigned
+DOC-0001,Caleb Rasmussen,Consulting,Remote / Home Office,Assigned
+DOC-0002,,,IT Storage Room,Retired
+DOC-0003,,,IT Storage Room,Available
+DOC-0004,Mira Abernathy,Finance,IT Storage Room,Assigned
+DOC-0005,,Consulting,IT Storage Room,Assigned
+DOC-0006,,,Riverside Office,Available
+DOC-0007,Lucas Rasmussen,Sales,HQ – Floor 2,Assigned
+DOC-0008,Caleb Quint,Consulting,HQ – Floor 4,Assigned
+DOC-0009,,,Remote / Home Office,Available
+DOC-0010,Mateo Marchetti,Sales,IT Storage Room,Assigned
+DOC-0011,Nina Moreau,Human Resources,HQ – Floor 4,Assigned
+DOC-0012,Silas Sorensen,Consulting,IT Storage Room,Assigned
+DOC-0013,Caleb Quint,Consulting,Riverside Office,Assigned
+DOC-0014,Andre Kowalczyk,Sales,Remote / Home Office,Assigned
+DOC-0015,Rafael Quint,Sales,Riverside Office,Assigned
+DOC-0016,Dmitri Fairweather,Operations,Riverside Office,Assigned
+DOC-0017,,,Riverside Office,Available
+DOC-0018,Freya Oyelaran,Operations,Riverside Office,Assigned
+DOC-0019,,,HQ – Floor 4,Available
+DOC-0020,Andre Fairweather,Marketing,HQ – Floor 3,Assigned
+DOC-0021,,,HQ – Floor 4,Available
+DOC-0022,Omar Szabo,Legal,HQ – Floor 4,Assigned
+DOC-0023,Victor Szabo,Consulting,HQ – Floor 3,Assigned
+DOC-0024,Felix Achterberg,Sales,IT Storage Room,Assigned
+DOC-0025,Priya Pemberton,Marketing,IT Storage Room,Assigned
+DOC-0026,,,Riverside Office,Available
+DOC-0027,,,HQ – Floor 4,Available
+DOC-0028,Lucas Duarte,Finance,HQ – Floor 2,Assigned
+DOC-0029,Amara Delacroix,Consulting,,Assigned
+DOC-0030,Hana Arrowood,Consulting,HQ – Floor 2,Assigned
+DOC-0031,Ava Petrov,Human Resources,HQ – Floor 4,Assigned
+DOC-0032,Elena Petrov,Consulting,Riverside Office,Assigned
+DOC-0033,Ava Duarte,Operations,HQ – Floor 4,Assigned
+DOC-0034,,,IT Storage Room,Under maintenance
+DOC-0035,Elena Torvik,Operations,Remote / Home Office,Assigned
+DOC-0036,Felix Achterberg,Sales,Riverside Office,Assigned
+DOC-0037,Liam Galloway,Operations,Remote / Home Office,Assigned
+DOC-0038,,,HQ – Floor 4,Available
+DOC-0039,,,IT Storage Room,Available
+DOC-0040,Marcus Fairweather,Operations,,Assigned
+DOC-0041,,,HQ – Floor 2,Available
+DOC-0042,,,HQ – Floor 4,Available
+DOC-0043,,,,Available
+DOC-0044,Yara Marchetti,Marketing,HQ – Floor 3,Assigned
+DOC-0045,Nina Kowalczyk,Legal,IT Storage Room,Assigned
+DOC-0046,,,HQ – Floor 3,Available
+DOC-0047,,,HQ – Floor 2,Available
+DOC-0048,Jonah Duarte,Sales,HQ – Floor 4,Assigned
+DOC-0049,Desmond Brennan,Information Technology,Riverside Office,Assigned
+DOC-0050,,,HQ – Floor 4,Available
+DOC-0051,Maya Bellamy,Information Technology,,Assigned
+DOC-0052,,Consulting,IT Storage Room,Assigned
+DOC-0053,Noah Lindqvist,Operations,Riverside Office,Assigned
+DOC-0054,Keira Kessler,Operations,HQ – Floor 3,Assigned
+DOC-0055,Keira Tanaka,Consulting,HQ – Floor 4,Assigned
+DOC-0056,Hugo Kessler,Marketing,Riverside Office,Assigned
+DOC-0057,Marcus Blackwood,Consulting,Riverside Office,Assigned
+DOC-0058,Tobias Nakashima,Finance,IT Storage Room,Assigned
+DOC-0059,Ethan Arrowood,Legal,IT Storage Room,Assigned
+DOC-0060,Ines Lindqvist,Marketing,HQ – Floor 3,Assigned
+DOC-0061,Yara Delacroix,Sales,Remote / Home Office,Assigned
+DOC-0062,Zara Brennan,Finance,HQ – Floor 3,Assigned
+DOC-0063,Elena Petrov,Consulting,HQ – Floor 3,Assigned
+DOC-0064,,,HQ – Floor 3,Retired
+DOC-0065,Isla Delacroix,Information Technology,HQ – Floor 4,Assigned
+DOC-0066,,,IT Storage Room,Under maintenance
+DOC-0067,Lucas Pemberton,Legal,IT Storage Room,Assigned
+DOC-0068,Mateo Kowalczyk,Consulting,IT Storage Room,Assigned
+DOC-0069,,,IT Storage Room,Available
+DOC-0070,,,HQ – Floor 2,Retired
+PRN-0001,,Consulting,HQ – Floor 2,Assigned
+PRN-0002,,,IT Storage Room,Available
+PRN-0003,,Consulting,HQ – Floor 2,Assigned
+PRN-0004,,Marketing,HQ – Floor 2,Assigned
+PRN-0005,,Legal,Riverside Office,Assigned
+PRN-0006,,,HQ – Floor 3,Available
+PRN-0007,,Legal,HQ – Floor 3,Assigned
+PRN-0008,,Finance,Remote / Home Office,Assigned
+PRN-0009,,,HQ – Floor 2,Available
+PRN-0010,,,HQ – Floor 4,Available
+PRN-0011,,Consulting,HQ – Floor 4,Assigned
+PRN-0012,,Consulting,HQ – Floor 4,Assigned
+PRN-0013,,Sales,Remote / Home Office,Assigned
+PRN-0014,,Operations,HQ – Floor 3,Assigned
+PRN-0015,,,IT Storage Room,Under maintenance
+PRN-0016,,,IT Storage Room,Available
+PRN-0017,,Consulting,HQ – Floor 2,Assigned
+PRN-0018,,Consulting,Riverside Office,Assigned
+PRN-0019,,,Riverside Office,Available
+PRN-0020,,,HQ – Floor 2,Lost
+PRN-0021,,Operations,HQ – Floor 2,Assigned
+PRN-0022,,,HQ – Floor 4,Available
+PRN-0023,,Consulting,HQ – Floor 2,Assigned
+PRN-0024,,Consulting,HQ – Floor 3,Assigned
+PRN-0025,,,Riverside Office,Available
+PRN-0026,,Marketing,,Assigned
+PRN-0027,,,Remote / Home Office,Available
+PRN-0028,,Consulting,HQ – Floor 4,Assigned
+PRN-0029,,Operations,Riverside Office,Assigned
+PRN-0030,,,HQ – Floor 4,Available

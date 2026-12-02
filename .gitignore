@@ -1,0 +1,15 @@
+# secrets
+.env
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# node / playwright
+node_modules/
+dist/
+test-results/
+playwright-report/
+# local artifacts
+*.sql.gz
+backups/
