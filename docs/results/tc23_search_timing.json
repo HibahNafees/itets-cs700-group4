@@ -1,13 +1,13 @@
 {
   "test": "TC-23",
   "requirement": "NFR-04",
-  "measured_at": "2026-12-02T06:40:33+00:00",
+  "measured_at": "2026-12-02T07:18:37+00:00",
   "records": 1200,
   "queries": 20,
   "limit_ms": 3000.0,
-  "median_ms": 47.0,
-  "max_ms": 69.5,
-  "min_ms": 23.5,
+  "median_ms": 50.5,
+  "max_ms": 92.8,
+  "min_ms": 25.6,
   "method": "end-to-end HTTP over localhost to a threaded Werkzeug server; one request per query; time includes auth check, count query, page query and JSON encoding",
   "environment": {
     "python": "3.12.3",
@@ -20,7 +20,7 @@
       "params": {
         "q": "LAP-0142"
       },
-      "ms": 58.2,
+      "ms": 62.4,
       "total": 1,
       "returned": 1
     },
@@ -30,7 +30,7 @@
       "params": {
         "q": "LAP"
       },
-      "ms": 47.3,
+      "ms": 38.0,
       "total": 420,
       "returned": 50
     },
@@ -40,7 +40,7 @@
       "params": {
         "q": "LTBZHDJ"
       },
-      "ms": 61.0,
+      "ms": 56.0,
       "total": 1,
       "returned": 1
     },
@@ -50,7 +50,7 @@
       "params": {
         "q": "Monitor"
       },
-      "ms": 45.7,
+      "ms": 53.1,
       "total": 330,
       "returned": 50
     },
@@ -60,7 +60,7 @@
       "params": {
         "q": "Finance"
       },
-      "ms": 61.4,
+      "ms": 51.4,
       "total": 89,
       "returned": 50
     },
@@ -70,7 +70,7 @@
       "params": {
         "q": "HQ"
       },
-      "ms": 41.2,
+      "ms": 51.7,
       "total": 539,
       "returned": 50
     },
@@ -80,7 +80,7 @@
       "params": {
         "q": "Riverside Office"
       },
-      "ms": 61.6,
+      "ms": 46.2,
       "total": 182,
       "returned": 50
     },
@@ -90,7 +90,7 @@
       "params": {
         "q": "Under maintenance"
       },
-      "ms": 51.5,
+      "ms": 51.7,
       "total": 60,
       "returned": 50
     },
@@ -100,7 +100,7 @@
       "params": {
         "q": "Lost"
       },
-      "ms": 69.5,
+      "ms": 92.8,
       "total": 24,
       "returned": 24
     },
@@ -110,7 +110,7 @@
       "params": {
         "q": "Szabo"
       },
-      "ms": 64.7,
+      "ms": 71.6,
       "total": 21,
       "returned": 21
     },
@@ -120,7 +120,7 @@
       "params": {
         "q": "Jasper Szabo"
       },
-      "ms": 49.0,
+      "ms": 52.0,
       "total": 2,
       "returned": 2
     },
@@ -130,7 +130,7 @@
       "params": {
         "status": "Assigned"
       },
-      "ms": 37.2,
+      "ms": 45.9,
       "total": 720,
       "returned": 50
     },
@@ -141,7 +141,7 @@
         "status": "Available",
         "page": 5
       },
-      "ms": 35.2,
+      "ms": 25.6,
       "total": 360,
       "returned": 50
     },
@@ -151,7 +151,7 @@
       "params": {
         "department_id": 2
       },
-      "ms": 44.5,
+      "ms": 37.8,
       "total": 89,
       "returned": 50
     },
@@ -161,7 +161,7 @@
       "params": {
         "location_id": 4
       },
-      "ms": 23.5,
+      "ms": 26.6,
       "total": 182,
       "returned": 50
     },
@@ -173,7 +173,7 @@
         "status": "Assigned",
         "department_id": 2
       },
-      "ms": 46.7,
+      "ms": 45.3,
       "total": 35,
       "returned": 35
     },
@@ -183,7 +183,7 @@
       "params": {
         "q": "zzzz-no-such-thing"
       },
-      "ms": 69.1,
+      "ms": 40.6,
       "total": 0,
       "returned": 0
     },
@@ -193,7 +193,7 @@
       "params": {
         "q": "' OR 1=1 -- "
       },
-      "ms": 45.2,
+      "ms": 57.7,
       "total": 0,
       "returned": 0
     },
@@ -203,7 +203,7 @@
       "params": {
         "page": 24
       },
-      "ms": 39.8,
+      "ms": 49.6,
       "total": 1200,
       "returned": 50
     },
@@ -213,7 +213,7 @@
       "params": {
         "q": "a"
       },
-      "ms": 36.5,
+      "ms": 33.1,
       "total": 1175,
       "returned": 50
     }

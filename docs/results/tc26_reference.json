@@ -1,7 +1,7 @@
 {
   "test": "TC-26",
   "requirement": "NFR-06",
-  "measured_at": "2026-12-02T06:40:38+00:00",
+  "measured_at": "2026-12-02T07:18:43+00:00",
   "sample_size": 100,
   "random_seed": 2026,
   "matched": 100,
