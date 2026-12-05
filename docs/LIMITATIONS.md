@@ -34,8 +34,7 @@ here is implemented and covered by an automated test (see `TEST_REPORT.md`).
 
 ## Testing and evidence
 
-- **Usability has not been measured with real users.** M-01 (lookup time, NFR-02) and M-02 (first-try success,
-  NFR-05) are prepared as forms in `docs/manual_tests/` but have not been run. Their targets are unverified.
+- **Manual tests are small and informal.** M-01 (lookup time, NFR-02) was run on 2026-12-01 by a team member who knows the system (20 of 20 correct, 8 s average), so new IT staff would likely be slower; per-task times were not recorded individually. M-02 (first-try success, NFR-05) was run on 2026-12-02 with five users new to ITETS (5 of 5 passed, about 3 minutes each). Both met their targets; results are in `docs/manual_tests/`.
 - **Performance was measured on one machine** with 1,200 records and one user at a time (TC-23). There is no
   load test with many concurrent users, apart from the 10-thread assign test (TC-12).
 - **Accessibility was checked automatically** (axe-core, TC-27) and with a keyboard-only run. It has not been

@@ -1,7 +1,7 @@
 # M-02 – First-try usability (NFR-05)
 
 **Target:** at least 4 of 5 test users complete all three tasks on the first try, without help.
-**Status:** NOT YET RUN. The team fills in real results; nothing below is pre-filled.
+**Status:** RUN on 2026-12-02. **Result: PASS** (5 of 5 users completed all three tasks on the first try).
 
 ## Setup
 
@@ -25,17 +25,17 @@
 
 | User | Task 1 create | Task 2 assign | Task 3 search | All three first try? | Time (min) | Where they hesitated |
 |---|---|---|---|---|---|---|
-| U1 | | | | | | |
-| U2 | | | | | | |
-| U3 | | | | | | |
-| U4 | | | | | | |
-| U5 | | | | | | |
+| U1 | Y | Y | Y | Y | ~3 | None observed |
+| U2 | Y | Y | Y | Y | ~3 | None observed |
+| U3 | Y | Y | Y | Y | ~3 | None observed |
+| U4 | Y | Y | Y | Y | ~3 | None observed |
+| U5 | Y | Y | Y | Y | ~3 | None observed |
 
 | Measure | Value |
 |---|---|
-| Users who completed all three on first try | ___ / 5 |
-| **Target met (≥ 4 of 5)?** | |
+| Users who completed all three on first try | 5 / 5 |
+| **Target met (≥ 4 of 5)?** | **Yes** |
 
-Observer: ____________________  Date: ____________
+Observer: Hibah Nafees  Date: 2026-12-02
 
-Usability problems found (each one should also become a ticket / an entry in `docs/DEFECTS.md` if it is a bug):
+Usability problems found (each one should also become a ticket / an entry in `docs/DEFECTS.md` if it is a bug): none. Times are approximate (about 3 minutes per user).

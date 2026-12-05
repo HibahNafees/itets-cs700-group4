@@ -19,7 +19,7 @@ user management and plain-language errors. Viewers never see employee names.
 - **Demo access, accounts and roles:** [docs/ACCESS.md](docs/ACCESS.md)
 - **User guide (one page per role):** [docs/USER_GUIDE.md](docs/USER_GUIDE.md)
 - **Test report:** [docs/TEST_REPORT.md](docs/TEST_REPORT.md) · **Defects:** [docs/DEFECTS.md](docs/DEFECTS.md) · **Limitations:** [docs/LIMITATIONS.md](docs/LIMITATIONS.md)
-- **Manual test forms (M-01, M-02):** [docs/manual_tests/](docs/manual_tests/)
+- **Manual tests (M-01, M-02), run 2026-12-01/02, both passed:** [docs/manual_tests/](docs/manual_tests/)
 
 ## Setup
 
